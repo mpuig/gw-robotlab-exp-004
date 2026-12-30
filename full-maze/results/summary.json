@@ -1,0 +1,282 @@
+{
+  "native": {
+    "pairs": 2004,
+    "missing": 0,
+    "invalid": 0,
+    "ref_commands": 1605400,
+    "target_commands": 1607945,
+    "aligned_commands": 1603907,
+    "aligned_states": 1605911,
+    "ref_outcome": {
+      "goal": 1073,
+      "timeout": 874,
+      "fall": 57
+    },
+    "target_outcome": {
+      "goal": 1070,
+      "timeout": 876,
+      "fall": 58
+    },
+    "verdict": {
+      "unchanged": 1999,
+      "loss": 4,
+      "gain": 1
+    },
+    "transitions": {
+      "goal->goal": 1069,
+      "timeout->timeout": 873,
+      "fall->fall": 57,
+      "goal->fall": 1,
+      "goal->timeout": 3,
+      "timeout->goal": 1
+    },
+    "shared_delta_commands": {
+      "goal": {
+        "-45": 2,
+        "-33": 1,
+        "-26": 1,
+        "-23": 1,
+        "-9": 1,
+        "-8": 1,
+        "-3": 2,
+        "-2": 6,
+        "-1": 12,
+        "0": 1015,
+        "1": 10,
+        "2": 2,
+        "3": 3,
+        "4": 1,
+        "5": 2,
+        "6": 1,
+        "9": 1,
+        "10": 1,
+        "15": 1,
+        "17": 1,
+        "23": 1,
+        "24": 1,
+        "40": 1,
+        "149": 1
+      },
+      "fall": {
+        "-1": 1,
+        "0": 55,
+        "485": 1
+      },
+      "timeout": {
+        "0": 873
+      }
+    },
+    "unequal": {
+      "time": {
+        "pairs": 0,
+        "samples": 0
+      },
+      "qpos": {
+        "pairs": 2004,
+        "samples": 1603833
+      },
+      "qvel": {
+        "pairs": 2004,
+        "samples": 1603821
+      },
+      "xpos": {
+        "pairs": 2003,
+        "samples": 1526241
+      },
+      "obs": {
+        "pairs": 1336,
+        "samples": 940448
+      },
+      "cell": {
+        "pairs": 97,
+        "samples": 3922
+      },
+      "actions": {
+        "pairs": 934,
+        "samples": 232377
+      },
+      "ctrl": {
+        "pairs": 932,
+        "samples": 358062
+      },
+      "ncon": {
+        "pairs": 236,
+        "samples": 5366
+      },
+      "tilt": {
+        "pairs": 2004,
+        "samples": 1442975
+      },
+      "ball_xyz": {
+        "pairs": 2003,
+        "samples": 1526512
+      },
+      "ball_quat": {
+        "pairs": 2004,
+        "samples": 1603689
+      }
+    },
+    "peaks": {
+      "xpos_max_l2": {
+        "value": 0.9326761565745745,
+        "case": "generated-random-10065-ppo_rand_hint"
+      },
+      "actions_max_l2": {
+        "value": 2.8284271247461903,
+        "case": "generated-random-10117-ppo_rand_hint"
+      },
+      "ctrl_max_l2": {
+        "value": 0.46340020917289676,
+        "case": "generated-S-10093-ppo_rand_hint"
+      },
+      "tilt_max_l2": {
+        "value": 0.44017223494349195,
+        "case": "generated-S-10093-ppo_rand_hint"
+      },
+      "ball_xyz_max_l2": {
+        "value": 0.9326342259574523,
+        "case": "generated-random-10065-ppo_rand_hint"
+      },
+      "ball_angle_max_rad": {
+        "value": 3.141467188567798,
+        "case": "generated-random-10152-expert"
+      }
+    }
+  },
+  "fixed": {
+    "pairs": 2004,
+    "missing": 0,
+    "invalid": 0,
+    "ref_commands": 1605400,
+    "target_commands": 1602842,
+    "aligned_commands": 1602842,
+    "aligned_states": 1604846,
+    "ref_outcome": {
+      "goal": 1073,
+      "timeout": 874,
+      "fall": 57
+    },
+    "target_outcome": {
+      "goal": 996,
+      "timeout": 872,
+      "fall": 63,
+      "censored": 73
+    },
+    "verdict": {
+      "unchanged": 1923,
+      "loss": 6,
+      "censored": 73,
+      "changed failure": 1,
+      "gain": 1
+    },
+    "transitions": {
+      "goal->goal": 995,
+      "timeout->timeout": 872,
+      "fall->fall": 56,
+      "goal->fall": 6,
+      "goal->censored": 72,
+      "timeout->fall": 1,
+      "timeout->goal": 1,
+      "fall->censored": 1
+    },
+    "shared_delta_commands": {
+      "goal": {
+        "-45": 1,
+        "-38": 1,
+        "-36": 1,
+        "-23": 1,
+        "-18": 1,
+        "-15": 1,
+        "-10": 1,
+        "-8": 1,
+        "-4": 5,
+        "-3": 2,
+        "-2": 9,
+        "-1": 12,
+        "0": 959
+      },
+      "fall": {
+        "0": 56
+      },
+      "timeout": {
+        "0": 872
+      }
+    },
+    "unequal": {
+      "time": {
+        "pairs": 0,
+        "samples": 0
+      },
+      "qpos": {
+        "pairs": 2004,
+        "samples": 1602768
+      },
+      "qvel": {
+        "pairs": 2004,
+        "samples": 1602756
+      },
+      "xpos": {
+        "pairs": 2002,
+        "samples": 1517669
+      },
+      "obs": {
+        "pairs": 1553,
+        "samples": 981308
+      },
+      "cell": {
+        "pairs": 163,
+        "samples": 9951
+      },
+      "actions": {
+        "pairs": 0,
+        "samples": 0
+      },
+      "ctrl": {
+        "pairs": 0,
+        "samples": 0
+      },
+      "ncon": {
+        "pairs": 304,
+        "samples": 7281
+      },
+      "tilt": {
+        "pairs": 2004,
+        "samples": 1400305
+      },
+      "ball_xyz": {
+        "pairs": 2002,
+        "samples": 1517936
+      },
+      "ball_quat": {
+        "pairs": 2004,
+        "samples": 1602624
+      }
+    },
+    "peaks": {
+      "xpos_max_l2": {
+        "value": 0.9864824238604376,
+        "case": "generated-S-10164-ppo_rand_hint"
+      },
+      "actions_max_l2": {
+        "value": 0.0,
+        "case": null
+      },
+      "ctrl_max_l2": {
+        "value": 0.0,
+        "case": null
+      },
+      "tilt_max_l2": {
+        "value": 0.004701051675047605,
+        "case": "generated-random-10056-ppo_rand_hint"
+      },
+      "ball_xyz_max_l2": {
+        "value": 0.9897454200338041,
+        "case": "generated-S-10164-ppo_rand_hint"
+      },
+      "ball_angle_max_rad": {
+        "value": 3.1411500825240157,
+        "case": "generated-S-10044-ppo_rand_hint"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "seal": "a272f0a637fcec82c2355ce412119e7ead38e20d18004dc75235b4d46030110a",
+  "archives": {
+    "001": {
+      "start": "2026-12-30T14:56:12.064915+00:00",
+      "end": "2026-12-30T14:56:20.737070+00:00"
+    },
+    "003": {
+      "start": "2026-12-30T14:56:22.349089+00:00",
+      "end": "2026-12-30T14:56:47.894443+00:00"
+    }
+  },
+  "captures": {
+    "001-source": {
+      "start": "2026-12-30T14:57:02.844335+00:00",
+      "end": "2026-12-30T14:57:26.513696+00:00",
+      "report_sha256": "8616a08d9ebed79e1dbd88ed67ebacdc9c23c09ab2d58a5de2f7b4685e5ab002",
+      "pilot_report_sha256": "7eef02f2d472c2073f9690afa331aacadfc384fe4735c26b0b28285aec9721dd",
+      "episodes": 400,
+      "shared_starts": 100,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "001-target": {
+      "start": "2026-12-30T14:58:20.926019+00:00",
+      "end": "2026-12-30T14:58:41.401905+00:00",
+      "report_sha256": "703733fec6f5db091291e135ed85d50e6e96f1a416afa12b70fd689a96a12f1b",
+      "pilot_report_sha256": "9ee7375d9be4b795a26d1a51776da91524bdb01b81e9c73618215c011fc7e015",
+      "episodes": 400,
+      "shared_starts": 100,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "003-source": {
+      "start": "2026-12-30T14:57:28.306416+00:00",
+      "end": "2026-12-30T14:58:17.921023+00:00",
+      "report_sha256": "1919322c4f0682249121a1badef3a5fa8f47bb6e558fd55a99849719b07199d5",
+      "pilot_report_sha256": "79a29988347dd4aed76dcef1801f35792662593fa53e5c2b9d9571536176aaf7",
+      "episodes": 869,
+      "shared_starts": 433,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "003-target": {
+      "start": "2026-12-30T14:58:44.236711+00:00",
+      "end": "2026-12-30T14:59:28.314136+00:00",
+      "report_sha256": "92066994107df8a45075f0bf308591903f1d5345d6e69a1d219ba97154870efb",
+      "pilot_report_sha256": "27d389572481b500e46e67f84d07aebc02725dea8827f6db5af57ec1c1cfbf56",
+      "episodes": 869,
+      "shared_starts": 433,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    }
+  },
+  "exp003_replacement": {
+    "source": {
+      "passes": false,
+      "blockers": [
+        "known: delivery regression at S030",
+        "local: delivery regression at L001",
+        "local: delivery regression at L002",
+        "local: delivery regression at L003",
+        "local: delivery regression at L004",
+        "local: delivery regression at L005",
+        "local: delivery regression at L006",
+        "local: delivery regression at L007",
+        "held_out: delivery regression at H116",
+        "held_out: delivery regression at H117",
+        "held_out: delivery regression at H118",
+        "held_out: delivery regression at H119",
+        "held_out: delivery regression at H120",
+        "held_out: delivery regression at H121",
+        "held_out: delivery regression at H122",
+        "held_out: delivery regression at H123",
+        "held_out: delivery regression at H124",
+        "held_out: delivery regression at H125",
+        "held_out: delivery regression at H126"
+      ]
+    },
+    "target": {
+      "passes": false,
+      "blockers": [
+        "known: delivery regression at S030",
+        "local: delivery regression at L001",
+        "local: delivery regression at L002",
+        "local: delivery regression at L003",
+        "local: delivery regression at L004",
+        "local: delivery regression at L005",
+        "local: delivery regression at L006",
+        "local: delivery regression at L007",
+        "held_out: delivery regression at H116",
+        "held_out: delivery regression at H117",
+        "held_out: delivery regression at H118",
+        "held_out: delivery regression at H119",
+        "held_out: delivery regression at H120",
+        "held_out: delivery regression at H121",
+        "held_out: delivery regression at H122",
+        "held_out: delivery regression at H123",
+        "held_out: delivery regression at H124",
+        "held_out: delivery regression at H125",
+        "held_out: delivery regression at H126"
+      ]
+    }
+  }
+}

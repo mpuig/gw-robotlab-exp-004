@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "paired_frames": 8200,
+    "unchanged_frames": 0,
+    "changed_pixels": 136566,
+    "pixel_denominator": 2519040000,
+    "min": 15,
+    "median": 16.0,
+    "max": 21,
+    "frames_above_one_level": 554,
+    "peak_channel_delta": 123,
+    "pilot_matches": 246
+  },
+  "table_sha256": "9ee754405f3f4d804e9a2835ec9573d40d0cf5512957c2f4ad45491ade95d6e0",
+  "context": {
+    "GL_RENDERER": "Apple M4 Max",
+    "GL_VENDOR": "Apple",
+    "GL_VERSION": "2.1 Metal - 91.7",
+    "api": "mujoco.rendering.classic.renderer",
+    "backend": "cgl",
+    "camera": "overview",
+    "numpy": "2.6.0",
+    "pillow": "13.0.0",
+    "python": "3.12.11"
+  },
+  "inputs": {
+    "exp001-v1.csv": "6c817fea53dc7a9942391e05f003fdbe81b774a5196dfd49734cb10b615719ee",
+    "exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+    "full_camera.py": "4e9066564abea4f2f4fca7e7556005db14a448a7470ef20f3c3bf0d066a7b433",
+    "graphics.py": "229d2e75f74bb9c51aa9d9e1e27c062a3cb7636c3b81ee6ad881400ac29ad653",
+    "workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0"
+  },
+  "identical_capture_pairs_per_engine": 200,
+  "versions": [
+    "3.17.0",
+    "4.2.0"
+  ]
+}

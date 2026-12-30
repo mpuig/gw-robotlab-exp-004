@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" font-family="sans-serif" font-size="17" fill="#202932">
+<title>Distance to goal, randomized start 10030</title>
+<desc>Replay enters the goal on command 448, the original policy on 450. Live on 4.2, the ball stays outside and times out.</desc>
+<rect width="720" height="364" fill="#faf9f5"/>
+<text x="26" y="34" font-weight="bold">Horizontal distance to goal (mm)</text>
+<rect x="67" y="257" width="420" height="35" fill="#dcece1"/>
+<path d="M67 257H487" stroke="#979e9e"/><text x="29" y="263">40</text>
+<path d="M67 187H487" stroke="#979e9e"/><text x="29" y="193">50</text>
+<path d="M67 117H487" stroke="#979e9e"/><text x="29" y="123">60</text>
+<text x="67" y="315" text-anchor="middle">430</text>
+<text x="172" y="315" text-anchor="middle">435</text>
+<text x="277" y="315" text-anchor="middle">440</text>
+<text x="382" y="315" text-anchor="middle">445</text>
+<text x="487" y="315" text-anchor="middle">450</text>
+<text x="277" y="345" text-anchor="middle">Command</text><text x="79" y="281">Goal: under 40 mm</text>
+<g fill="#202932"><polyline points="67,146.12 88,138.81 109,126.03 130,109.38 151,105.77 172,109.11 193,113.41 214,117.96 235,123.00 256,128.86 277,135.89 298,144.45 319,154.76 340,166.61 361,179.66 382,193.75 403,208.65 424,224.16 445,240.04 466,256.09 487,272.16" stroke="#202932" stroke-width="2" fill="none"/>
+<circle cx="67" cy="146.12" r="3"/>
+<circle cx="88" cy="138.81" r="3"/>
+<circle cx="109" cy="126.03" r="3"/>
+<circle cx="130" cy="109.38" r="3"/>
+<circle cx="151" cy="105.77" r="3"/>
+<circle cx="172" cy="109.11" r="3"/>
+<circle cx="193" cy="113.41" r="3"/>
+<circle cx="214" cy="117.96" r="3"/>
+<circle cx="235" cy="123.00" r="3"/>
+<circle cx="256" cy="128.86" r="3"/>
+<circle cx="277" cy="135.89" r="3"/>
+<circle cx="298" cy="144.45" r="3"/>
+<circle cx="319" cy="154.76" r="3"/>
+<circle cx="340" cy="166.61" r="3"/>
+<circle cx="361" cy="179.66" r="3"/>
+<circle cx="382" cy="193.75" r="3"/>
+<circle cx="403" cy="208.65" r="3"/>
+<circle cx="424" cy="224.16" r="3"/>
+<circle cx="445" cy="240.04" r="3"/>
+<circle cx="466" cy="256.09" r="3"/>
+<circle cx="487" cy="272.16" r="3"/>
+<path d="M487 272.16l20 27H542" fill="none" stroke="#202932"/><text x="550" y="305.16">3.17 live</text></g>
+<g fill="#af430c"><polyline points="67,144.93 88,136.20 109,122.39 130,106.79 151,106.69 172,111.21 193,116.45 214,122.07 235,128.45 256,135.97 277,144.95 298,155.40 319,167.11 340,180.07 361,194.21 382,209.37 403,225.35 424,241.90 445,258.80" stroke="#af430c" stroke-width="2" fill="none"/>
+<circle cx="67" cy="144.93" r="3"/>
+<circle cx="88" cy="136.20" r="3"/>
+<circle cx="109" cy="122.39" r="3"/>
+<circle cx="130" cy="106.79" r="3"/>
+<circle cx="151" cy="106.69" r="3"/>
+<circle cx="172" cy="111.21" r="3"/>
+<circle cx="193" cy="116.45" r="3"/>
+<circle cx="214" cy="122.07" r="3"/>
+<circle cx="235" cy="128.45" r="3"/>
+<circle cx="256" cy="135.97" r="3"/>
+<circle cx="277" cy="144.95" r="3"/>
+<circle cx="298" cy="155.40" r="3"/>
+<circle cx="319" cy="167.11" r="3"/>
+<circle cx="340" cy="180.07" r="3"/>
+<circle cx="361" cy="194.21" r="3"/>
+<circle cx="382" cy="209.37" r="3"/>
+<circle cx="403" cy="225.35" r="3"/>
+<circle cx="424" cy="241.90" r="3"/>
+<circle cx="445" cy="258.80" r="3"/>
+<path d="M445 258.80l20 -28H542" fill="none" stroke="#af430c"/><text x="550" y="236.80">4.2 replay</text></g>
+<g fill="#036b79"><polyline points="67,143.88 88,137.35 109,125.25 130,108.86 151,103.45 172,106.04 193,109.63 214,113.15 235,116.79 256,120.55 277,124.30 298,127.81 319,130.87 340,133.35 361,135.25 382,136.70 403,137.84 424,138.74 445,139.43 466,139.90 487,140.19" stroke="#036b79" stroke-width="2" fill="none"/>
+<circle cx="67" cy="143.88" r="3"/>
+<circle cx="88" cy="137.35" r="3"/>
+<circle cx="109" cy="125.25" r="3"/>
+<circle cx="130" cy="108.86" r="3"/>
+<circle cx="151" cy="103.45" r="3"/>
+<circle cx="172" cy="106.04" r="3"/>
+<circle cx="193" cy="109.63" r="3"/>
+<circle cx="214" cy="113.15" r="3"/>
+<circle cx="235" cy="116.79" r="3"/>
+<circle cx="256" cy="120.55" r="3"/>
+<circle cx="277" cy="124.30" r="3"/>
+<circle cx="298" cy="127.81" r="3"/>
+<circle cx="319" cy="130.87" r="3"/>
+<circle cx="340" cy="133.35" r="3"/>
+<circle cx="361" cy="135.25" r="3"/>
+<circle cx="382" cy="136.70" r="3"/>
+<circle cx="403" cy="137.84" r="3"/>
+<circle cx="424" cy="138.74" r="3"/>
+<circle cx="445" cy="139.43" r="3"/>
+<circle cx="466" cy="139.90" r="3"/>
+<circle cx="487" cy="140.19" r="3"/>
+<path d="M487 140.19l20 0H542" fill="none" stroke="#036b79"/><text x="550" y="146.19">4.2 live</text></g>
+</svg>

@@ -1,0 +1,920 @@
+{
+  "audit": [
+    "Frozen inputs and 2004 archive episodes matched.",
+    "All frozen inputs match.",
+    "2004 episodes verified; 82 pilot traces matched",
+    "Report verified."
+  ],
+  "pilot_rows_matched": 32,
+  "analyze_sha256": "bd62c14800ea08065b419acf1661b58260c18041c3f106136528e93425b735a9",
+  "3.17.0": {
+    "runtime": {
+      "python": "3.12.8 (v3.12.8:2dc476bcb91, Dec  3 2024, 14:43:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+      "executable_sha256": "a7f5b535d61d1c7326824204ac80f045a97a652abb154421e2c74fcc365a3539",
+      "system": "macOS-27.2.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "cpu": "Apple M4 Max",
+      "uv": "uv 0.11.28 (ebf0f43d7 2026-07-07 aarch64-apple-darwin)",
+      "package": "3.17.0",
+      "native": "3.17.0",
+      "native_id": 3017000,
+      "builds": {
+        "_functions.cpython-312-darwin.so": "a9f93acf8e7069f570297d7171ada194ca893770f4bbe634951de89e994e58cf",
+        "_structs.cpython-312-darwin.so": "42ef03a6b0da6f41caed3a378056c924d3f5556f636d1f5438bb7c198d82aedd",
+        "libmujoco.3.17.0.dylib": "454d51fa639100018579716bd68e61285e9b53c9241b029680d82dec95bc8d53"
+      },
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "PyOpenGL": "4.0.0",
+        "absl-py": "2.5.1",
+        "cloudpickle": "3.1.2",
+        "etils": "1.15.0",
+        "filelock": "4.7.0",
+        "fsspec": "2026.9.0",
+        "glfw": "2.11.1",
+        "gw-robotlab-exp-000": "0.1.0",
+        "gymnasium": "1.4.0",
+        "mpmath": "1.3.0",
+        "mujoco": "3.17.0",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "pillow": "13.0.0",
+        "setuptools": "84.2.1",
+        "stable_baselines3": "2.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.1",
+        "typing_extensions": "4.16.0",
+        "websockets": "17.4",
+        "zipp": "4.1.2"
+      },
+      "environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "torch_threads": [
+        1,
+        1
+      ],
+      "torch_dtype": "torch.float32",
+      "inputs": {
+        "inputs.json": "6981aeb2a9f433101154fb0b58a92f41905420551cd8c6a98dd205ba7d26da0e"
+      },
+      "scripts": {
+        "run.py": "993cc40ded25e28fc25f5aaf07c72d5b9ec22793106723e50c2d2b320eeb6cce",
+        "pins.py": "518ae507908184312cb17d3cfd958ac258bd9aca887dd6f559c80a89de688ee2",
+        "setup.sh": "75228acf0b517aa73cda67403d87547c7544fca7151d27c60a9a9e0986e673d9",
+        "env.sh": "45739696ac288bdaf155fd6e5dde113e867219e6eca72ee93a505eef350f0385",
+        "audit.sh": "3ad7bc611f1a21caab19888d0c8f7daac90a08268cfd6e81a8429e6481605da4",
+        "run.sh": "0f68bf0082b98bd6d78bb429bf327028ceed2ee35a7643d862b64b454a159af5"
+      },
+      "workers": 4
+    },
+    "models": {
+      "fixed": {
+        "xml_sha256": "d524d6b75b350bb19c376f43c5d9c528f0e926542c6f2aeb30d61182610c47ac",
+        "joints": [
+          "tilt_x",
+          "tilt_y",
+          ""
+        ],
+        "actuators": [
+          "tilt_x",
+          "tilt_y"
+        ],
+        "bodies": [
+          "world",
+          "tray",
+          "ball"
+        ],
+        "masses": [
+          0.0,
+          3.3675,
+          0.02
+        ],
+        "friction": [
+          [
+            0.4,
+            0.005,
+            0.0001
+          ],
+          [
+            1.0,
+            0.005,
+            0.0001
+          ]
+        ],
+        "options": {
+          "ccd_iterations": 35,
+          "ccd_tolerance": 1e-06,
+          "cone": 0,
+          "density": 0.0,
+          "disableactuator": 0,
+          "disableflags": 0,
+          "enableflags": 0,
+          "gravity": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "impratio": 1.0,
+          "integrator": 0,
+          "iterations": 100,
+          "jacobian": 2,
+          "ls_iterations": 50,
+          "ls_tolerance": 0.01,
+          "magnetic": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "noslip_iterations": 0,
+          "noslip_tolerance": 1e-06,
+          "o_friction": [
+            1.0,
+            1.0,
+            0.005,
+            0.0001,
+            0.0001
+          ],
+          "o_margin": 0.0,
+          "o_solimp": [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "o_solref": [
+            0.02,
+            1.0
+          ],
+          "sdf_initpoints": 40,
+          "sdf_iterations": 10,
+          "sleep_tolerance": 0.001,
+          "solver": 2,
+          "timestep": 0.002,
+          "tolerance": 1e-08,
+          "viscosity": 0.0,
+          "wind": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "enums": {
+          "integrator": "mjINT_EULER",
+          "solver": "mjSOL_NEWTON",
+          "cone": "mjCONE_PYRAMIDAL",
+          "jacobian": "mjJAC_AUTO"
+        },
+        "arrays": {
+          "geom_contype": "bb6923db2867aada8690fe566d62cdc2cf028149bd284b0b6f117ba3e7db93bd",
+          "geom_conaffinity": "bb6923db2867aada8690fe566d62cdc2cf028149bd284b0b6f117ba3e7db93bd",
+          "geom_pos": "47291f34a4abf466deabfc4a1bf1a52e4edc3cda15a6543a5345c17bb62f5961",
+          "geom_quat": "31bec874d3c513283b3a52f50885d31c65fb4818a3586847d014a9829d3b2353",
+          "geom_size": "5c4c505aee3af4cff5a6bd661f2f057f11730c4f05bb9515951aa7de9c9c24b8",
+          "geom_type": "9e3e6fab101990e07308605288badf2f8c3ca31f3ba1288f70b17ac90209e5d7",
+          "geom_bodyid": "a7053993e238e7e0741e2a5f5761c14df157e5a6193385a9bbb89a3aec7a6ad2",
+          "geom_friction": "0213b671404003ab6bcb2b3741627f248db3d24e4375b557d2b6034436299101",
+          "geom_condim": "b575ee3fba8853d9abf903b6d431ef25a080b84a3d18e0d67c68f25e2b7c36e7",
+          "geom_priority": "360d579dbd14759b41afdf7fb5e80c0101e15150ae401d59f92a1e32d129f7cb",
+          "geom_solref": "cf917e432156b353184273e1a68479daaec4c7d5aadef60272bf19036b1afad5",
+          "geom_solimp": "adb578289d9d639bd96f8d5156974c55a55846a3fc86ee733e6111600f62da93",
+          "geom_solmix": "5967ff20c14e0671f71f436127ec5169b030afc154507a403bfbbb60824a5fa1",
+          "geom_gap": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "geom_margin": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "jnt_type": "aa6e75c1263e5cdfb359fd6e3a627d9d94f1ee1a6b4944aec21f93c8ef0bfd3a",
+          "jnt_axis": "1332df685c45a61a0ac008a6a653295b8c5655361c1d34b6304b22ec40235fb8",
+          "jnt_range": "1c5a687d6ec86ded84d653b00effd2bc67dfa77c018e0609226fd5fca9445488",
+          "jnt_qposadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "jnt_dofadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "dof_damping": "c912b57bf7093ec6fc6c92dd8c8bac319d8a10e17a7f36fe77744d166db5318d",
+          "actuator_trnid": "436cb44211f38427a44ef723d6e957ebc7e6bd4d1e0d13485a9ec999cb53accf",
+          "actuator_trntype": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "actuator_ctrlrange": "75d2205c8bb460ee61aa2532241841c036267287dc691a303cf53a6596be1bd9",
+          "actuator_gainprm": "7cb40b528ccb90f75c130a0d0c5d2cbf8e428cf5b98dc961340ef6405d0967f7",
+          "actuator_biasprm": "d4b80112e73d0555ab1548a8e6aa574aa053c6a6db8885fcdd2fed3103841fb4",
+          "body_mass": "e38cde222de99d627219d89f424390be792cb8a7e4db050725a54aff2377b720",
+          "body_inertia": "40c668b6351d8bfd073ecc645ecef005be88e7b23fa8ba20da4dd8333bd08169"
+        },
+        "mask": 16383,
+        "size": 54,
+        "fields": {
+          "mjSTATE_TIME": [
+            1,
+            1
+          ],
+          "mjSTATE_QPOS": [
+            2,
+            9
+          ],
+          "mjSTATE_QVEL": [
+            4,
+            8
+          ],
+          "mjSTATE_ACT": [
+            8,
+            0
+          ],
+          "mjSTATE_HISTORY": [
+            16,
+            0
+          ],
+          "mjSTATE_WARMSTART": [
+            32,
+            8
+          ],
+          "mjSTATE_CTRL": [
+            64,
+            2
+          ],
+          "mjSTATE_QFRC_APPLIED": [
+            128,
+            8
+          ],
+          "mjSTATE_XFRC_APPLIED": [
+            256,
+            18
+          ],
+          "mjSTATE_EQ_ACTIVE": [
+            512,
+            0
+          ],
+          "mjSTATE_MOCAP_POS": [
+            1024,
+            0
+          ],
+          "mjSTATE_MOCAP_QUAT": [
+            2048,
+            0
+          ],
+          "mjSTATE_USERDATA": [
+            4096,
+            0
+          ],
+          "mjSTATE_PLUGIN": [
+            8192,
+            0
+          ]
+        }
+      },
+      "generated": {
+        "xml_sha256": "af5c26667fd53b456860d0b2c1dcfb6b3a44eb766505cfa44b9bf0a1e6be6aac",
+        "joints": [
+          "tilt_x",
+          "tilt_y",
+          ""
+        ],
+        "actuators": [
+          "tilt_x",
+          "tilt_y"
+        ],
+        "bodies": [
+          "world",
+          "tray",
+          "ball"
+        ],
+        "masses": [
+          0.0,
+          5.0,
+          0.02
+        ],
+        "friction": [
+          [
+            0.4,
+            0.005,
+            0.0001
+          ],
+          [
+            1.0,
+            0.005,
+            0.0001
+          ]
+        ],
+        "options": {
+          "ccd_iterations": 35,
+          "ccd_tolerance": 1e-06,
+          "cone": 0,
+          "density": 0.0,
+          "disableactuator": 0,
+          "disableflags": 0,
+          "enableflags": 0,
+          "gravity": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "impratio": 1.0,
+          "integrator": 0,
+          "iterations": 100,
+          "jacobian": 2,
+          "ls_iterations": 50,
+          "ls_tolerance": 0.01,
+          "magnetic": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "noslip_iterations": 0,
+          "noslip_tolerance": 1e-06,
+          "o_friction": [
+            1.0,
+            1.0,
+            0.005,
+            0.0001,
+            0.0001
+          ],
+          "o_margin": 0.0,
+          "o_solimp": [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "o_solref": [
+            0.02,
+            1.0
+          ],
+          "sdf_initpoints": 40,
+          "sdf_iterations": 10,
+          "sleep_tolerance": 0.001,
+          "solver": 2,
+          "timestep": 0.002,
+          "tolerance": 1e-08,
+          "viscosity": 0.0,
+          "wind": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "enums": {
+          "integrator": "mjINT_EULER",
+          "solver": "mjSOL_NEWTON",
+          "cone": "mjCONE_PYRAMIDAL",
+          "jacobian": "mjJAC_AUTO"
+        },
+        "arrays": {
+          "geom_contype": "32116f795b843651e4be759cb901cb76d6e3d367f8da32fc2e4e12af1c9ff489",
+          "geom_conaffinity": "32116f795b843651e4be759cb901cb76d6e3d367f8da32fc2e4e12af1c9ff489",
+          "geom_pos": "ee2d5b0a522af168497fc225405a196787d054f305cbc2c681f387aa6d266df7",
+          "geom_quat": "02978130407c125ea9f933894d6514086022440e077658b88906f0f61f33f803",
+          "geom_size": "d090e03d03d84f68f2c639e1ebae75d9eb32a151cf601fcb5e9edceeac0822e8",
+          "geom_type": "e6ab913a75cce9fd4d51adede5cd2da571fc362236fa20c48a82dfa5981ebd27",
+          "geom_bodyid": "bf56440e4c1bd77eae4f9ef6abd2ccc6ba4add6ea3400a405c04646dd5ece7ab",
+          "geom_friction": "23d25786d33770d93096b504a29d4334b2bbd081fcffb89e21b5eb580fa9456e",
+          "geom_condim": "846b05ea70c0c031881bbf7de04120fd5bb8fb339b90d3f1fedcf248fbbd37e8",
+          "geom_priority": "12525d303b667ee3d0917d8257a21fa0ae80a706be72d4fe8fa4b06739bdbe38",
+          "geom_solref": "6e187004d7403499fc6d8fa03b379288ad9e649b2fb5c61d896b4a9c2d7e73e0",
+          "geom_solimp": "4aafc3e41f478bd70921933e3203d6346f1f68e9a39a86ec6bc50b3902c3075a",
+          "geom_solmix": "7b2d2921913416cfff1237df42239a76ac7c78649910753385c49456275c9d4e",
+          "geom_gap": "4d43e29c25a5373456903bfaf34890647e795515a94dcf1a1034d6d952b5dce0",
+          "geom_margin": "4d43e29c25a5373456903bfaf34890647e795515a94dcf1a1034d6d952b5dce0",
+          "jnt_type": "aa6e75c1263e5cdfb359fd6e3a627d9d94f1ee1a6b4944aec21f93c8ef0bfd3a",
+          "jnt_axis": "1332df685c45a61a0ac008a6a653295b8c5655361c1d34b6304b22ec40235fb8",
+          "jnt_range": "1c5a687d6ec86ded84d653b00effd2bc67dfa77c018e0609226fd5fca9445488",
+          "jnt_qposadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "jnt_dofadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "dof_damping": "c912b57bf7093ec6fc6c92dd8c8bac319d8a10e17a7f36fe77744d166db5318d",
+          "actuator_trnid": "436cb44211f38427a44ef723d6e957ebc7e6bd4d1e0d13485a9ec999cb53accf",
+          "actuator_trntype": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "actuator_ctrlrange": "75d2205c8bb460ee61aa2532241841c036267287dc691a303cf53a6596be1bd9",
+          "actuator_gainprm": "bef2dd067901e4479835af441ea2ffe2d49edc8822fef19f51a698b2a79b49d2",
+          "actuator_biasprm": "19610f852b188294e47e0aa35e853a14df72b3177fed25125d62e8be6df0ebad",
+          "body_mass": "f15f9b4e6420658a49cd1c690d3d52bf500af0f915cfbccb517c35942a232c02",
+          "body_inertia": "0094db5b24368c7e8ff9abfc631c4de5dddeb01dd3b339e6640084779d9002e0"
+        },
+        "mask": 16383,
+        "size": 54,
+        "fields": {
+          "mjSTATE_TIME": [
+            1,
+            1
+          ],
+          "mjSTATE_QPOS": [
+            2,
+            9
+          ],
+          "mjSTATE_QVEL": [
+            4,
+            8
+          ],
+          "mjSTATE_ACT": [
+            8,
+            0
+          ],
+          "mjSTATE_HISTORY": [
+            16,
+            0
+          ],
+          "mjSTATE_WARMSTART": [
+            32,
+            8
+          ],
+          "mjSTATE_CTRL": [
+            64,
+            2
+          ],
+          "mjSTATE_QFRC_APPLIED": [
+            128,
+            8
+          ],
+          "mjSTATE_XFRC_APPLIED": [
+            256,
+            18
+          ],
+          "mjSTATE_EQ_ACTIVE": [
+            512,
+            0
+          ],
+          "mjSTATE_MOCAP_POS": [
+            1024,
+            0
+          ],
+          "mjSTATE_MOCAP_QUAT": [
+            2048,
+            0
+          ],
+          "mjSTATE_USERDATA": [
+            4096,
+            0
+          ],
+          "mjSTATE_PLUGIN": [
+            8192,
+            0
+          ]
+        }
+      }
+    },
+    "verified_sha256": "57acc8552402482a35ae50245bb87906f311b22259a0c68132d61f72d508138d"
+  },
+  "4.2.0": {
+    "runtime": {
+      "python": "3.12.8 (v3.12.8:2dc476bcb91, Dec  3 2024, 14:43:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+      "executable_sha256": "a7f5b535d61d1c7326824204ac80f045a97a652abb154421e2c74fcc365a3539",
+      "system": "macOS-27.2.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "cpu": "Apple M4 Max",
+      "uv": "uv 0.11.28 (ebf0f43d7 2026-07-07 aarch64-apple-darwin)",
+      "package": "4.2.0",
+      "native": "4.2.0",
+      "native_id": 4002000,
+      "builds": {
+        "_functions.cpython-312-darwin.so": "dbbb9b3913d48499b0d42eaa4c02854ad42f20b682fb5a2afa4bcca4dd33eb1c",
+        "_structs.cpython-312-darwin.so": "2a5dfd1a5815e5f878a8989d8c4e163d59607649f8d0faaa3424d96d5edca0d1",
+        "libmujoco.4.2.0.dylib": "18864a67944cb0d654a5010e06ba4a3e4ecb465805196e39f058b5bae46ed424",
+        "libmujoco_filament.dylib": "8752faf80cea7350f5aec165b07122f39eb79375aba21fdb6530bb5e1784f957"
+      },
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "PyOpenGL": "4.0.0",
+        "absl-py": "2.5.1",
+        "cloudpickle": "3.1.2",
+        "etils": "1.15.0",
+        "filelock": "4.7.0",
+        "fsspec": "2026.9.0",
+        "glfw": "2.11.1",
+        "gw-robotlab-exp-000": "0.1.0",
+        "gymnasium": "1.4.0",
+        "mpmath": "1.3.0",
+        "mujoco": "4.2.0",
+        "mujoco-core": "4.2.0",
+        "mujoco-studio": "4.2.0",
+        "mujoco-studio-wasm": "4.2.0",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "pillow": "13.0.0",
+        "setuptools": "84.2.1",
+        "stable_baselines3": "2.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.1",
+        "typing_extensions": "4.16.0",
+        "websockets": "17.4",
+        "zipp": "4.1.2"
+      },
+      "environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "torch_threads": [
+        1,
+        1
+      ],
+      "torch_dtype": "torch.float32",
+      "inputs": {
+        "inputs.json": "6981aeb2a9f433101154fb0b58a92f41905420551cd8c6a98dd205ba7d26da0e"
+      },
+      "scripts": {
+        "run.py": "993cc40ded25e28fc25f5aaf07c72d5b9ec22793106723e50c2d2b320eeb6cce",
+        "pins.py": "518ae507908184312cb17d3cfd958ac258bd9aca887dd6f559c80a89de688ee2",
+        "setup.sh": "75228acf0b517aa73cda67403d87547c7544fca7151d27c60a9a9e0986e673d9",
+        "env.sh": "45739696ac288bdaf155fd6e5dde113e867219e6eca72ee93a505eef350f0385",
+        "audit.sh": "3ad7bc611f1a21caab19888d0c8f7daac90a08268cfd6e81a8429e6481605da4",
+        "run.sh": "0f68bf0082b98bd6d78bb429bf327028ceed2ee35a7643d862b64b454a159af5"
+      },
+      "workers": 4
+    },
+    "models": {
+      "fixed": {
+        "xml_sha256": "d524d6b75b350bb19c376f43c5d9c528f0e926542c6f2aeb30d61182610c47ac",
+        "joints": [
+          "tilt_x",
+          "tilt_y",
+          ""
+        ],
+        "actuators": [
+          "tilt_x",
+          "tilt_y"
+        ],
+        "bodies": [
+          "world",
+          "tray",
+          "ball"
+        ],
+        "masses": [
+          0.0,
+          3.3675,
+          0.02
+        ],
+        "friction": [
+          [
+            0.4,
+            0.005,
+            0.0001
+          ],
+          [
+            1.0,
+            0.005,
+            0.0001
+          ]
+        ],
+        "options": {
+          "ccd_iterations": 35,
+          "ccd_tolerance": 1e-06,
+          "cone": 0,
+          "density": 0.0,
+          "disableactuator": 0,
+          "disableflags": 0,
+          "enableflags": 0,
+          "fricmix": 0,
+          "gravity": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "impratio": 1.0,
+          "integrator": 0,
+          "iterations": 100,
+          "jacobian": 2,
+          "ls_iterations": 50,
+          "ls_tolerance": 0.01,
+          "magnetic": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "noslip_iterations": 0,
+          "noslip_tolerance": 1e-06,
+          "o_friction": [
+            1.0,
+            1.0,
+            0.005,
+            0.0001,
+            0.0001
+          ],
+          "o_margin": 0.0,
+          "o_solimp": [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "o_solref": [
+            0.02,
+            1.0
+          ],
+          "sdf_initpoints": 40,
+          "sdf_iterations": 10,
+          "sleep_tolerance": 0.001,
+          "solmix": 0,
+          "solver": 2,
+          "timestep": 0.002,
+          "tolerance": 1e-08,
+          "viscosity": 0.0,
+          "wind": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "enums": {
+          "integrator": "mjINT_EULER",
+          "solver": "mjSOL_NEWTON",
+          "cone": "mjCONE_PYRAMIDAL",
+          "jacobian": "mjJAC_AUTO"
+        },
+        "arrays": {
+          "geom_contype": "bb6923db2867aada8690fe566d62cdc2cf028149bd284b0b6f117ba3e7db93bd",
+          "geom_conaffinity": "bb6923db2867aada8690fe566d62cdc2cf028149bd284b0b6f117ba3e7db93bd",
+          "geom_pos": "47291f34a4abf466deabfc4a1bf1a52e4edc3cda15a6543a5345c17bb62f5961",
+          "geom_quat": "31bec874d3c513283b3a52f50885d31c65fb4818a3586847d014a9829d3b2353",
+          "geom_size": "5c4c505aee3af4cff5a6bd661f2f057f11730c4f05bb9515951aa7de9c9c24b8",
+          "geom_type": "9e3e6fab101990e07308605288badf2f8c3ca31f3ba1288f70b17ac90209e5d7",
+          "geom_bodyid": "a7053993e238e7e0741e2a5f5761c14df157e5a6193385a9bbb89a3aec7a6ad2",
+          "geom_friction": "0213b671404003ab6bcb2b3741627f248db3d24e4375b557d2b6034436299101",
+          "geom_condim": "b575ee3fba8853d9abf903b6d431ef25a080b84a3d18e0d67c68f25e2b7c36e7",
+          "geom_priority": "360d579dbd14759b41afdf7fb5e80c0101e15150ae401d59f92a1e32d129f7cb",
+          "geom_solref": "cf917e432156b353184273e1a68479daaec4c7d5aadef60272bf19036b1afad5",
+          "geom_solimp": "adb578289d9d639bd96f8d5156974c55a55846a3fc86ee733e6111600f62da93",
+          "geom_gap": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "geom_margin": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "jnt_type": "aa6e75c1263e5cdfb359fd6e3a627d9d94f1ee1a6b4944aec21f93c8ef0bfd3a",
+          "jnt_axis": "1332df685c45a61a0ac008a6a653295b8c5655361c1d34b6304b22ec40235fb8",
+          "jnt_range": "1c5a687d6ec86ded84d653b00effd2bc67dfa77c018e0609226fd5fca9445488",
+          "jnt_qposadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "jnt_dofadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "dof_damping": "c912b57bf7093ec6fc6c92dd8c8bac319d8a10e17a7f36fe77744d166db5318d",
+          "actuator_trnid": "436cb44211f38427a44ef723d6e957ebc7e6bd4d1e0d13485a9ec999cb53accf",
+          "actuator_trntype": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "actuator_ctrlrange": "75d2205c8bb460ee61aa2532241841c036267287dc691a303cf53a6596be1bd9",
+          "actuator_gainprm": "7cb40b528ccb90f75c130a0d0c5d2cbf8e428cf5b98dc961340ef6405d0967f7",
+          "actuator_biasprm": "d4b80112e73d0555ab1548a8e6aa574aa053c6a6db8885fcdd2fed3103841fb4",
+          "body_mass": "e38cde222de99d627219d89f424390be792cb8a7e4db050725a54aff2377b720",
+          "body_inertia": "3453b9861b445a400970b1fbe5446480f4b2b8340323dc9c39dfc7b6dab0be09"
+        },
+        "mask": 32767,
+        "size": 54,
+        "fields": {
+          "mjSTATE_TIME": [
+            1,
+            1
+          ],
+          "mjSTATE_QPOS": [
+            2,
+            9
+          ],
+          "mjSTATE_QVEL": [
+            4,
+            8
+          ],
+          "mjSTATE_ACT": [
+            8,
+            0
+          ],
+          "mjSTATE_HISTORY": [
+            16,
+            0
+          ],
+          "mjSTATE_WARMSTART": [
+            32,
+            8
+          ],
+          "mjSTATE_CTRL": [
+            64,
+            2
+          ],
+          "mjSTATE_QFRC_APPLIED": [
+            128,
+            8
+          ],
+          "mjSTATE_XFRC_APPLIED": [
+            256,
+            18
+          ],
+          "mjSTATE_EQ_ACTIVE": [
+            512,
+            0
+          ],
+          "mjSTATE_MOCAP_POS": [
+            1024,
+            0
+          ],
+          "mjSTATE_MOCAP_QUAT": [
+            2048,
+            0
+          ],
+          "mjSTATE_USERDATA": [
+            4096,
+            0
+          ],
+          "mjSTATE_PLUGIN": [
+            8192,
+            0
+          ],
+          "mjSTATE_PLASTIC": [
+            16384,
+            0
+          ]
+        }
+      },
+      "generated": {
+        "xml_sha256": "af5c26667fd53b456860d0b2c1dcfb6b3a44eb766505cfa44b9bf0a1e6be6aac",
+        "joints": [
+          "tilt_x",
+          "tilt_y",
+          ""
+        ],
+        "actuators": [
+          "tilt_x",
+          "tilt_y"
+        ],
+        "bodies": [
+          "world",
+          "tray",
+          "ball"
+        ],
+        "masses": [
+          0.0,
+          5.0,
+          0.02
+        ],
+        "friction": [
+          [
+            0.4,
+            0.005,
+            0.0001
+          ],
+          [
+            1.0,
+            0.005,
+            0.0001
+          ]
+        ],
+        "options": {
+          "ccd_iterations": 35,
+          "ccd_tolerance": 1e-06,
+          "cone": 0,
+          "density": 0.0,
+          "disableactuator": 0,
+          "disableflags": 0,
+          "enableflags": 0,
+          "fricmix": 0,
+          "gravity": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "impratio": 1.0,
+          "integrator": 0,
+          "iterations": 100,
+          "jacobian": 2,
+          "ls_iterations": 50,
+          "ls_tolerance": 0.01,
+          "magnetic": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "noslip_iterations": 0,
+          "noslip_tolerance": 1e-06,
+          "o_friction": [
+            1.0,
+            1.0,
+            0.005,
+            0.0001,
+            0.0001
+          ],
+          "o_margin": 0.0,
+          "o_solimp": [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "o_solref": [
+            0.02,
+            1.0
+          ],
+          "sdf_initpoints": 40,
+          "sdf_iterations": 10,
+          "sleep_tolerance": 0.001,
+          "solmix": 0,
+          "solver": 2,
+          "timestep": 0.002,
+          "tolerance": 1e-08,
+          "viscosity": 0.0,
+          "wind": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "enums": {
+          "integrator": "mjINT_EULER",
+          "solver": "mjSOL_NEWTON",
+          "cone": "mjCONE_PYRAMIDAL",
+          "jacobian": "mjJAC_AUTO"
+        },
+        "arrays": {
+          "geom_contype": "32116f795b843651e4be759cb901cb76d6e3d367f8da32fc2e4e12af1c9ff489",
+          "geom_conaffinity": "32116f795b843651e4be759cb901cb76d6e3d367f8da32fc2e4e12af1c9ff489",
+          "geom_pos": "ee2d5b0a522af168497fc225405a196787d054f305cbc2c681f387aa6d266df7",
+          "geom_quat": "02978130407c125ea9f933894d6514086022440e077658b88906f0f61f33f803",
+          "geom_size": "d090e03d03d84f68f2c639e1ebae75d9eb32a151cf601fcb5e9edceeac0822e8",
+          "geom_type": "e6ab913a75cce9fd4d51adede5cd2da571fc362236fa20c48a82dfa5981ebd27",
+          "geom_bodyid": "bf56440e4c1bd77eae4f9ef6abd2ccc6ba4add6ea3400a405c04646dd5ece7ab",
+          "geom_friction": "23d25786d33770d93096b504a29d4334b2bbd081fcffb89e21b5eb580fa9456e",
+          "geom_condim": "846b05ea70c0c031881bbf7de04120fd5bb8fb339b90d3f1fedcf248fbbd37e8",
+          "geom_priority": "12525d303b667ee3d0917d8257a21fa0ae80a706be72d4fe8fa4b06739bdbe38",
+          "geom_solref": "6e187004d7403499fc6d8fa03b379288ad9e649b2fb5c61d896b4a9c2d7e73e0",
+          "geom_solimp": "4aafc3e41f478bd70921933e3203d6346f1f68e9a39a86ec6bc50b3902c3075a",
+          "geom_gap": "4d43e29c25a5373456903bfaf34890647e795515a94dcf1a1034d6d952b5dce0",
+          "geom_margin": "4d43e29c25a5373456903bfaf34890647e795515a94dcf1a1034d6d952b5dce0",
+          "jnt_type": "aa6e75c1263e5cdfb359fd6e3a627d9d94f1ee1a6b4944aec21f93c8ef0bfd3a",
+          "jnt_axis": "1332df685c45a61a0ac008a6a653295b8c5655361c1d34b6304b22ec40235fb8",
+          "jnt_range": "1c5a687d6ec86ded84d653b00effd2bc67dfa77c018e0609226fd5fca9445488",
+          "jnt_qposadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "jnt_dofadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+          "dof_damping": "c912b57bf7093ec6fc6c92dd8c8bac319d8a10e17a7f36fe77744d166db5318d",
+          "actuator_trnid": "436cb44211f38427a44ef723d6e957ebc7e6bd4d1e0d13485a9ec999cb53accf",
+          "actuator_trntype": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "actuator_ctrlrange": "75d2205c8bb460ee61aa2532241841c036267287dc691a303cf53a6596be1bd9",
+          "actuator_gainprm": "bef2dd067901e4479835af441ea2ffe2d49edc8822fef19f51a698b2a79b49d2",
+          "actuator_biasprm": "19610f852b188294e47e0aa35e853a14df72b3177fed25125d62e8be6df0ebad",
+          "body_mass": "f15f9b4e6420658a49cd1c690d3d52bf500af0f915cfbccb517c35942a232c02",
+          "body_inertia": "0094db5b24368c7e8ff9abfc631c4de5dddeb01dd3b339e6640084779d9002e0"
+        },
+        "mask": 32767,
+        "size": 54,
+        "fields": {
+          "mjSTATE_TIME": [
+            1,
+            1
+          ],
+          "mjSTATE_QPOS": [
+            2,
+            9
+          ],
+          "mjSTATE_QVEL": [
+            4,
+            8
+          ],
+          "mjSTATE_ACT": [
+            8,
+            0
+          ],
+          "mjSTATE_HISTORY": [
+            16,
+            0
+          ],
+          "mjSTATE_WARMSTART": [
+            32,
+            8
+          ],
+          "mjSTATE_CTRL": [
+            64,
+            2
+          ],
+          "mjSTATE_QFRC_APPLIED": [
+            128,
+            8
+          ],
+          "mjSTATE_XFRC_APPLIED": [
+            256,
+            18
+          ],
+          "mjSTATE_EQ_ACTIVE": [
+            512,
+            0
+          ],
+          "mjSTATE_MOCAP_POS": [
+            1024,
+            0
+          ],
+          "mjSTATE_MOCAP_QUAT": [
+            2048,
+            0
+          ],
+          "mjSTATE_USERDATA": [
+            4096,
+            0
+          ],
+          "mjSTATE_PLUGIN": [
+            8192,
+            0
+          ],
+          "mjSTATE_PLASTIC": [
+            16384,
+            0
+          ]
+        }
+      }
+    },
+    "verified_sha256": "bccf6fea68c9afb0758d961678beb7b85516bd9170559c6dc7288bd7184a0db2"
+  }
+}

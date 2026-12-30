@@ -1,0 +1,755 @@
+{
+  "groups": {
+    "001-native-official": {
+      "rows": 200,
+      "by_arm": {
+        "nominal": {
+          "M": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 100
+            }
+          },
+          "D": {
+            "both": 42,
+            "gain": 0,
+            "loss": 0,
+            "neither": 58,
+            "shared_delta_ticks": {
+              "0": 41,
+              "1": 1
+            }
+          }
+        },
+        "wide": {
+          "M": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 100
+            }
+          },
+          "D": {
+            "both": 73,
+            "gain": 0,
+            "loss": 0,
+            "neither": 27,
+            "shared_delta_ticks": {
+              "0": 73
+            }
+          }
+        }
+      },
+      "controller_contrast": {
+        "M": {
+          "source": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          },
+          "target": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          }
+        },
+        "D": {
+          "source": {
+            "both": 42,
+            "gain": 31,
+            "loss": 0,
+            "neither": 27
+          },
+          "target": {
+            "both": 42,
+            "gain": 31,
+            "loss": 0,
+            "neither": 27
+          }
+        }
+      },
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [
+        "S071-nominal"
+      ],
+      "event_flags": [],
+      "pose_flags": [
+        "S004-nominal",
+        "S011-wide",
+        "S024-nominal",
+        "S027-nominal",
+        "S029-nominal",
+        "S048-nominal",
+        "S058-wide",
+        "S069-wide",
+        "S071-nominal",
+        "S072-nominal",
+        "S079-wide",
+        "S085-nominal",
+        "S087-wide",
+        "S090-wide",
+        "S092-wide"
+      ],
+      "total_events": {
+        "source": 2945,
+        "target": 2945
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "S085",
+          "arm": "nominal",
+          "value": 0.00044121273600773167
+        },
+        "max_angle_rad": {
+          "id": "S085",
+          "arm": "nominal",
+          "value": 0.010077513020398454
+        },
+        "max_tcp_m": {
+          "id": "S085",
+          "arm": "nominal",
+          "value": 0.000233768783227978
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 200,
+        "first_position_over_tick": 10,
+        "first_angle_over_tick": 15,
+        "first_pose_over_tick": 15,
+        "first_tcp_tick": 200,
+        "first_opening_tick": 200,
+        "first_block_pos_tick": 200,
+        "first_block_quat_tick": 200,
+        "first_inside_tick": 1,
+        "first_bilateral_tick": 3,
+        "first_contact_count_tick": 37,
+        "first_qpos_tick": 200,
+        "first_qvel_tick": 200,
+        "first_warmstart_tick": 200
+      }
+    },
+    "001-shared-official": {
+      "rows": 200,
+      "by_arm": {
+        "nominal": {
+          "M": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 100
+            }
+          },
+          "D": {
+            "both": 42,
+            "gain": 0,
+            "loss": 0,
+            "neither": 58,
+            "shared_delta_ticks": {
+              "0": 42
+            }
+          }
+        },
+        "wide": {
+          "M": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 100
+            }
+          },
+          "D": {
+            "both": 73,
+            "gain": 0,
+            "loss": 0,
+            "neither": 27,
+            "shared_delta_ticks": {
+              "0": 73
+            }
+          }
+        }
+      },
+      "controller_contrast": {
+        "M": {
+          "source": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          },
+          "target": {
+            "both": 100,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          }
+        },
+        "D": {
+          "source": {
+            "both": 42,
+            "gain": 31,
+            "loss": 0,
+            "neither": 27
+          },
+          "target": {
+            "both": 42,
+            "gain": 31,
+            "loss": 0,
+            "neither": 27
+          }
+        }
+      },
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [],
+      "event_flags": [],
+      "pose_flags": [
+        "S024-nominal",
+        "S083-nominal",
+        "S087-wide",
+        "S092-wide"
+      ],
+      "total_events": {
+        "source": 2945,
+        "target": 2945
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "S083",
+          "arm": "nominal",
+          "value": 0.0004105409808567533
+        },
+        "max_angle_rad": {
+          "id": "S083",
+          "arm": "nominal",
+          "value": 0.009603684309753452
+        },
+        "max_tcp_m": {
+          "id": "S083",
+          "arm": "nominal",
+          "value": 0.00024393368534934417
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 200,
+        "first_position_over_tick": 4,
+        "first_angle_over_tick": 4,
+        "first_pose_over_tick": 4,
+        "first_tcp_tick": 200,
+        "first_opening_tick": 200,
+        "first_block_pos_tick": 200,
+        "first_block_quat_tick": 200,
+        "first_inside_tick": 0,
+        "first_bilateral_tick": 0,
+        "first_contact_count_tick": 14,
+        "first_qpos_tick": 200,
+        "first_qvel_tick": 200,
+        "first_warmstart_tick": 200
+      }
+    },
+    "003-shared-known": {
+      "rows": 6,
+      "by_arm": {
+        "BASELINE": {
+          "M": {
+            "both": 3,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 3
+            }
+          },
+          "D": {
+            "both": 2,
+            "gain": 0,
+            "loss": 0,
+            "neither": 1,
+            "shared_delta_ticks": {
+              "0": 2
+            }
+          }
+        },
+        "CANDIDATE": {
+          "M": {
+            "both": 3,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 3
+            }
+          },
+          "D": {
+            "both": 2,
+            "gain": 0,
+            "loss": 0,
+            "neither": 1,
+            "shared_delta_ticks": {
+              "0": 2
+            }
+          }
+        }
+      },
+      "controller_contrast": {
+        "M": {
+          "source": {
+            "both": 3,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          },
+          "target": {
+            "both": 3,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          }
+        },
+        "D": {
+          "source": {
+            "both": 1,
+            "gain": 1,
+            "loss": 1,
+            "neither": 0
+          },
+          "target": {
+            "both": 1,
+            "gain": 1,
+            "loss": 1,
+            "neither": 0
+          }
+        }
+      },
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [],
+      "event_flags": [],
+      "pose_flags": [],
+      "total_events": {
+        "source": 90,
+        "target": 90
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "S030",
+          "arm": "BASELINE",
+          "value": 9.373728085644913e-07
+        },
+        "max_angle_rad": {
+          "id": "S030",
+          "arm": "CANDIDATE",
+          "value": 4.201398187700303e-05
+        },
+        "max_tcp_m": {
+          "id": "S072",
+          "arm": "BASELINE",
+          "value": 7.888344255015969e-07
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 6,
+        "first_position_over_tick": 0,
+        "first_angle_over_tick": 0,
+        "first_pose_over_tick": 0,
+        "first_tcp_tick": 6,
+        "first_opening_tick": 6,
+        "first_block_pos_tick": 6,
+        "first_block_quat_tick": 6,
+        "first_inside_tick": 0,
+        "first_bilateral_tick": 0,
+        "first_contact_count_tick": 1,
+        "first_qpos_tick": 6,
+        "first_qvel_tick": 6,
+        "first_warmstart_tick": 6
+      }
+    },
+    "003-shared-local": {
+      "rows": 60,
+      "by_arm": {
+        "BASELINE": {
+          "M": {
+            "both": 30,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 30
+            }
+          },
+          "D": {
+            "both": 18,
+            "gain": 0,
+            "loss": 0,
+            "neither": 12,
+            "shared_delta_ticks": {
+              "0": 18
+            }
+          }
+        },
+        "CANDIDATE": {
+          "M": {
+            "both": 30,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 30
+            }
+          },
+          "D": {
+            "both": 20,
+            "gain": 0,
+            "loss": 0,
+            "neither": 10,
+            "shared_delta_ticks": {
+              "0": 19,
+              "1": 1
+            }
+          }
+        }
+      },
+      "controller_contrast": {
+        "M": {
+          "source": {
+            "both": 30,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          },
+          "target": {
+            "both": 30,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          }
+        },
+        "D": {
+          "source": {
+            "both": 11,
+            "gain": 9,
+            "loss": 7,
+            "neither": 3
+          },
+          "target": {
+            "both": 11,
+            "gain": 9,
+            "loss": 7,
+            "neither": 3
+          }
+        }
+      },
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [
+        "L015-CANDIDATE"
+      ],
+      "event_flags": [],
+      "pose_flags": [
+        "L024-BASELINE"
+      ],
+      "total_events": {
+        "source": 894,
+        "target": 894
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "L024",
+          "arm": "BASELINE",
+          "value": 0.00022107300454694628
+        },
+        "max_angle_rad": {
+          "id": "L024",
+          "arm": "BASELINE",
+          "value": 0.016861252492187395
+        },
+        "max_tcp_m": {
+          "id": "L024",
+          "arm": "BASELINE",
+          "value": 3.632028979668857e-05
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 60,
+        "first_position_over_tick": 1,
+        "first_angle_over_tick": 1,
+        "first_pose_over_tick": 1,
+        "first_tcp_tick": 60,
+        "first_opening_tick": 60,
+        "first_block_pos_tick": 60,
+        "first_block_quat_tick": 60,
+        "first_inside_tick": 1,
+        "first_bilateral_tick": 1,
+        "first_contact_count_tick": 5,
+        "first_qpos_tick": 60,
+        "first_qvel_tick": 60,
+        "first_warmstart_tick": 60
+      }
+    },
+    "003-shared-held_out": {
+      "rows": 800,
+      "by_arm": {
+        "BASELINE": {
+          "M": {
+            "both": 400,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 400
+            }
+          },
+          "D": {
+            "both": 170,
+            "gain": 0,
+            "loss": 0,
+            "neither": 230,
+            "shared_delta_ticks": {
+              "0": 170
+            }
+          }
+        },
+        "CANDIDATE": {
+          "M": {
+            "both": 400,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 400
+            }
+          },
+          "D": {
+            "both": 169,
+            "gain": 0,
+            "loss": 0,
+            "neither": 231,
+            "shared_delta_ticks": {
+              "0": 168,
+              "-1": 1
+            }
+          }
+        }
+      },
+      "controller_contrast": {
+        "M": {
+          "source": {
+            "both": 400,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          },
+          "target": {
+            "both": 400,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0
+          }
+        },
+        "D": {
+          "source": {
+            "both": 159,
+            "gain": 10,
+            "loss": 11,
+            "neither": 220
+          },
+          "target": {
+            "both": 159,
+            "gain": 10,
+            "loss": 11,
+            "neither": 220
+          }
+        }
+      },
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [
+        "H275-CANDIDATE"
+      ],
+      "event_flags": [],
+      "pose_flags": [
+        "H008-BASELINE",
+        "H014-CANDIDATE",
+        "H018-BASELINE",
+        "H020-BASELINE",
+        "H023-BASELINE",
+        "H025-CANDIDATE",
+        "H028-CANDIDATE",
+        "H030-CANDIDATE",
+        "H043-CANDIDATE",
+        "H057-CANDIDATE",
+        "H070-CANDIDATE",
+        "H071-CANDIDATE",
+        "H076-BASELINE",
+        "H077-BASELINE",
+        "H078-CANDIDATE",
+        "H090-BASELINE",
+        "H093-CANDIDATE",
+        "H095-BASELINE",
+        "H103-BASELINE",
+        "H107-CANDIDATE",
+        "H111-CANDIDATE",
+        "H113-CANDIDATE",
+        "H124-CANDIDATE",
+        "H275-CANDIDATE",
+        "H297-BASELINE",
+        "H305-BASELINE",
+        "H306-BASELINE",
+        "H307-CANDIDATE",
+        "H309-CANDIDATE",
+        "H315-BASELINE",
+        "H318-CANDIDATE",
+        "H332-CANDIDATE",
+        "H345-CANDIDATE",
+        "H346-CANDIDATE",
+        "H357-CANDIDATE",
+        "H373-CANDIDATE",
+        "H378-BASELINE",
+        "H378-CANDIDATE",
+        "H380-BASELINE",
+        "H381-CANDIDATE",
+        "H381-BASELINE",
+        "H383-BASELINE",
+        "H384-BASELINE",
+        "H386-BASELINE",
+        "H387-CANDIDATE",
+        "H388-BASELINE",
+        "H390-CANDIDATE",
+        "H391-CANDIDATE",
+        "H392-CANDIDATE",
+        "H394-CANDIDATE",
+        "H395-CANDIDATE",
+        "H395-BASELINE",
+        "H396-BASELINE",
+        "H398-BASELINE",
+        "H400-CANDIDATE"
+      ],
+      "total_events": {
+        "source": 11417,
+        "target": 11417
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "H077",
+          "arm": "BASELINE",
+          "value": 0.0012247524850692675
+        },
+        "max_angle_rad": {
+          "id": "H309",
+          "arm": "CANDIDATE",
+          "value": 0.017479108349494937
+        },
+        "max_tcp_m": {
+          "id": "H318",
+          "arm": "CANDIDATE",
+          "value": 0.0002584589713210363
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 800,
+        "first_position_over_tick": 31,
+        "first_angle_over_tick": 55,
+        "first_pose_over_tick": 55,
+        "first_tcp_tick": 800,
+        "first_opening_tick": 800,
+        "first_block_pos_tick": 800,
+        "first_block_quat_tick": 800,
+        "first_inside_tick": 1,
+        "first_bilateral_tick": 1,
+        "first_contact_count_tick": 122,
+        "first_qpos_tick": 800,
+        "first_qvel_tick": 800,
+        "first_warmstart_tick": 800
+      }
+    },
+    "003-shared-diagnostic": {
+      "rows": 3,
+      "by_arm": {
+        "REPLAY": {
+          "M": {
+            "both": 3,
+            "gain": 0,
+            "loss": 0,
+            "neither": 0,
+            "shared_delta_ticks": {
+              "0": 3
+            }
+          },
+          "D": {
+            "both": 2,
+            "gain": 0,
+            "loss": 0,
+            "neither": 1,
+            "shared_delta_ticks": {
+              "0": 2
+            }
+          }
+        }
+      },
+      "controller_contrast": {},
+      "contrast_changes": [],
+      "classification_changes": [],
+      "event_type_changes": [],
+      "event_shifts": [],
+      "event_flags": [],
+      "pose_flags": [],
+      "total_events": {
+        "source": 45,
+        "target": 45
+      },
+      "peaks": {
+        "max_position_m": {
+          "id": "S030",
+          "arm": "REPLAY",
+          "value": 9.373728085644913e-07
+        },
+        "max_angle_rad": {
+          "id": "S072",
+          "arm": "REPLAY",
+          "value": 2.764769013345475e-05
+        },
+        "max_tcp_m": {
+          "id": "S072",
+          "arm": "REPLAY",
+          "value": 7.888344255015969e-07
+        }
+      },
+      "with_drift": {
+        "first_state_tick": 3,
+        "first_position_over_tick": 0,
+        "first_angle_over_tick": 0,
+        "first_pose_over_tick": 0,
+        "first_tcp_tick": 3,
+        "first_opening_tick": 3,
+        "first_block_pos_tick": 3,
+        "first_block_quat_tick": 3,
+        "first_inside_tick": 0,
+        "first_bilateral_tick": 0,
+        "first_contact_count_tick": 1,
+        "first_qpos_tick": 3,
+        "first_qvel_tick": 3,
+        "first_warmstart_tick": 3
+      }
+    }
+  },
+  "exp003_replacement_passes": {
+    "source": false,
+    "target": false
+  }
+}
