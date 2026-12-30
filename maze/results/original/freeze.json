@@ -1,0 +1,23 @@
+{
+  ".python-version": "db3ef967a80f30770e652243d4e8292c73ee214e182ada70ce045e91aab40fa7",
+  "assets/maze.xml": "d524d6b75b350bb19c376f43c5d9c528f0e926542c6f2aeb30d61182610c47ac",
+  "assets/ramp.xml": "852099f919c3646f90cce4fee25185c4ca396991e08b8de0ff2ca097804e7a89",
+  "checkpoints/manifest.json": "914429cee54bf920022dad49b3a18e52d67deb51bb3b2f87adc3db47b7610f8a",
+  "checkpoints/ppo_maze.pth": "3350b1e17a1d0b99c37946ecd4c0c4066824b0f63a02914868e19a6b6560149a",
+  "checkpoints/ppo_maze_nohint.pth": "1a8b823ad6ba8997c83ad5977dbef9a2a6ea936262512d606ea6292410e77ea7",
+  "checkpoints/ppo_rand_hint.pth": "78d6ff064aa79a2de5babfd65b048614253238112d852a89100bd62f2fea18cf",
+  "checkpoints/ppo_rand_map.pth": "ef8584e8fcc87ddd3498079322830d0a08546ef85e7b1a99eeb835f3663f1ef8",
+  "docs/protocol.md": "29e5eed51d2d5a60f0cb91b5e9df972ed1a240898a9aafa4ebafe94762026ce3",
+  "pyproject.toml": "98099dfd23f23b33b91d2aa2f05ddd1302633da86b1ba7f9afe27f9f3a45f064",
+  "scenarios/cases.csv": "7486381d5cc02bf1a07ff082f67c3c31d35e805f2a804748eb0ddb4174fbf8c4",
+  "scripts/freeze.py": "b37bb12e3f7f32c7874783c9dd7bdbbffc7e3d1a9290dc06835cd8edc3c199cb",
+  "src/robot_lab/__init__.py": "151e96e0f9c4a3634a4155c5392b2d75cb179f3f316494e4069f5bf3eded68e4",
+  "src/robot_lab/build_maze.py": "574728a10350bc6dbb3e0f20de054879bb6466aaa0c051d376678fc16990a4c8",
+  "src/robot_lab/evaluation.py": "1b58d6c8b59946488b2c89d73c16bc2bbd18e07e983385ff9b3bb221ea59b715",
+  "src/robot_lab/maze_env.py": "9ee1f398ed0df9b3e45b55ae3af9ce3bb020b6d5dc71891e5aa1ef11a001aa98",
+  "src/robot_lab/maze_rand_env.py": "e5f22548a7901b27ad13d24c19c9b8e2694827807a8209c28a651e395a8d472e",
+  "src/robot_lab/random_maze.py": "025a31fea9a3391b5261f985c9453c6db03d11d9e07ba682ffe38f2fa164412d",
+  "src/robot_lab/train_ppo.py": "52949c066c034f0f51582ff5f6508b2b269a6350f69a5a581fc549530ea96f03",
+  "src/robot_lab/train_rand.py": "a0e38d575fcf29e2a8a21e6aa171c9c0982619f3f53006ac05472dc3d24e3b12",
+  "uv.lock": "245955fad114eea129881f7ebe047a3ea540fca504a65f0518b7972e65c89546"
+}

@@ -1,0 +1,123 @@
+{
+  "mujoco": "3.17.0",
+  "python": "3.12.11",
+  "numpy": "2.6.0",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "flags": {
+    "mjSTATE_TIME": 1,
+    "mjSTATE_QPOS": 2,
+    "mjSTATE_QVEL": 4,
+    "mjSTATE_ACT": 8,
+    "mjSTATE_HISTORY": 16,
+    "mjSTATE_WARMSTART": 32,
+    "mjSTATE_CTRL": 64,
+    "mjSTATE_QFRC_APPLIED": 128,
+    "mjSTATE_XFRC_APPLIED": 256,
+    "mjSTATE_EQ_ACTIVE": 512,
+    "mjSTATE_MOCAP_POS": 1024,
+    "mjSTATE_MOCAP_QUAT": 2048,
+    "mjSTATE_USERDATA": 4096,
+    "mjSTATE_PLUGIN": 8192
+  },
+  "workcell": {
+    "xml_sha256": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "joints": [
+      "y",
+      "x",
+      "z",
+      "left",
+      "right",
+      "free"
+    ],
+    "actuators": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "bodies": [
+      "world",
+      "bin",
+      "bridge",
+      "carriage",
+      "wrist",
+      "left",
+      "right",
+      "part"
+    ],
+    "layout": {
+      "jnt_type": "3ad04e1076412f9b0fcdb08f2a28da852dbc7b2ea9b5b5d1633a2b8ce96e2081",
+      "jnt_qposadr": "cd9a54ed1f18bf97db08914e280ea7349e11ca2c4885a4d8052552ceba84208d",
+      "jnt_dofadr": "cd9a54ed1f18bf97db08914e280ea7349e11ca2c4885a4d8052552ceba84208d",
+      "actuator_trnid": "bb32ed92581b905fa87fb97c4b3c8668654f50764a39d4200553fdd7f1fa0043",
+      "actuator_trntype": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90"
+    },
+    "fields": {
+      "mjSTATE_TIME": 1,
+      "mjSTATE_QPOS": 12,
+      "mjSTATE_QVEL": 11,
+      "mjSTATE_ACT": 0,
+      "mjSTATE_HISTORY": 0,
+      "mjSTATE_WARMSTART": 11,
+      "mjSTATE_CTRL": 5,
+      "mjSTATE_QFRC_APPLIED": 11,
+      "mjSTATE_XFRC_APPLIED": 48,
+      "mjSTATE_EQ_ACTIVE": 0,
+      "mjSTATE_MOCAP_POS": 0,
+      "mjSTATE_MOCAP_QUAT": 0,
+      "mjSTATE_USERDATA": 0,
+      "mjSTATE_PLUGIN": 0
+    },
+    "mask": 16383,
+    "size": 99,
+    "bundle_sha256": "14fa485082752db214c90841412610bac85548d6444f442b99ee994132a04e5c",
+    "rows": 533,
+    "max_abs_pose_component_difference": 0.0
+  },
+  "maze": {
+    "xml_sha256": "d524d6b75b350bb19c376f43c5d9c528f0e926542c6f2aeb30d61182610c47ac",
+    "joints": [
+      "tilt_x",
+      "tilt_y",
+      ""
+    ],
+    "actuators": [
+      "tilt_x",
+      "tilt_y"
+    ],
+    "bodies": [
+      "world",
+      "tray",
+      "ball"
+    ],
+    "layout": {
+      "jnt_type": "aa6e75c1263e5cdfb359fd6e3a627d9d94f1ee1a6b4944aec21f93c8ef0bfd3a",
+      "jnt_qposadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+      "jnt_dofadr": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+      "actuator_trnid": "436cb44211f38427a44ef723d6e957ebc7e6bd4d1e0d13485a9ec999cb53accf",
+      "actuator_trntype": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "fields": {
+      "mjSTATE_TIME": 1,
+      "mjSTATE_QPOS": 9,
+      "mjSTATE_QVEL": 8,
+      "mjSTATE_ACT": 0,
+      "mjSTATE_HISTORY": 0,
+      "mjSTATE_WARMSTART": 8,
+      "mjSTATE_CTRL": 2,
+      "mjSTATE_QFRC_APPLIED": 8,
+      "mjSTATE_XFRC_APPLIED": 18,
+      "mjSTATE_EQ_ACTIVE": 0,
+      "mjSTATE_MOCAP_POS": 0,
+      "mjSTATE_MOCAP_QUAT": 0,
+      "mjSTATE_USERDATA": 0,
+      "mjSTATE_PLUGIN": 0
+    },
+    "mask": 16383,
+    "size": 54,
+    "bundle_sha256": "b497f7e45fee89aa911ca88cdc8c3b2e213a8076a087d1303a1e85e9d2010a21",
+    "rows": 1,
+    "max_abs_pose_component_difference": 0.0
+  }
+}

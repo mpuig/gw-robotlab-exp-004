@@ -1,0 +1,4 @@
+mujoco==4.2.0 --hash=sha256:1324c504ca49193e66838f93bd2ddfe46da650b7dde03d38d596582dbb36997a
+mujoco-core==4.2.0 --hash=sha256:cf0caa39b96aba0fc6b4a0264aecc93153b74f870c915fdafcdc8b81e0b3f914
+mujoco-studio==4.2.0 --hash=sha256:245714c93e5685772f5ec5a2b50a89ad8d8ea02aae1678b63467a70641e6b6b4
+mujoco-studio-wasm==4.2.0 --hash=sha256:3a78bad4e8e8f80368f5293fd5e0a4760de12f9023e4f8c4976d6981e351cfe7

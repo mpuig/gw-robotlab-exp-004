@@ -1,0 +1,231 @@
+{
+  "environment": {
+    "packages": {
+      "zipp": "4.1.2",
+      "websockets": "17.4",
+      "pyopengl": "4.0.0",
+      "pillow": "13.0.0",
+      "etils": "1.15.0",
+      "mujoco": "3.17.0",
+      "glfw": "2.11.1",
+      "fsspec": "2026.9.0",
+      "numpy": "2.6.0",
+      "absl-py": "2.5.1",
+      "typing_extensions": "4.16.0"
+    },
+    "native": "3.17.0",
+    "header": 3017000,
+    "python": "3.12.11",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "cpu": "Apple M4 Max",
+    "logical_cpus": 14,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "build_sha256": {
+      "libmujoco.3.17.0.dylib": "454d51fa639100018579716bd68e61285e9b53c9241b029680d82dec95bc8d53",
+      "_render.cpython-312-darwin.so": "955aa802f2636149ed521b09e0ec88fecef373da59bfb641b600388ea3eacf2c",
+      "_structs.cpython-312-darwin.so": "42ef03a6b0da6f41caed3a378056c924d3f5556f636d1f5438bb7c198d82aedd",
+      "_batch.cpython-312-darwin.so": "b645305735689c791b89d992ae8a2e2ab387d7ceed1616fb7fcb466099329c73",
+      "_callbacks.cpython-312-darwin.so": "0c7146e09d90c2e1ad283808c75071effc0d4669419d6fc39413bc7d3313f003",
+      "_enums.cpython-312-darwin.so": "e66f73e52ef7309db19320b8c59f7a1e4aca84be36f4b0236be2c2260b2504f3",
+      "_specs.cpython-312-darwin.so": "2e328e780224c795f8fc73ef9947e45d26d0bf4aaf3914f30404d2ef1a9f25e8",
+      "_constants.cpython-312-darwin.so": "0c983c022bb99c8ebf8bd43b95ad08fb5a763c1f1ad70b019af27dbc09744670",
+      "_render_filament.cpython-312-darwin.so": "60c4282b9da8fa92d26e727999c9f807df59158486885f4eb102853a6340562a",
+      "_errors.cpython-312-darwin.so": "18d3f2cfa45b9a1a3bdca58a526e16152e9ced900e235c7044fa739419a4a56f",
+      "_rollout.cpython-312-darwin.so": "5f8ccf2f4711b0901a372ca6cb35a203f8a8192e6270c3c431898d77b882d2b8",
+      "_functions.cpython-312-darwin.so": "a9f93acf8e7069f570297d7171ada194ca893770f4bbe634951de89e994e58cf",
+      "_simulate.cpython-312-darwin.so": "8e48f393c85bbcb873c42a06c757a586aacc657eaf75d9c4bf8799179b488dda",
+      "_multiarray_umath.cpython-312-darwin.so": "25b67e9868e9a960db1ec8ef8fe62ae817a63e208eb9cb0b8e1d3375c27226f4",
+      "python3.12": "7fbe9fb8729edd10efa93d5fef798d7f2d9db2ed14bb583eea8b016c455301ae"
+    }
+  },
+  "inputs": {
+    "gw-robotlab-exp-004/workcell/run.py": "3a32f034ec1497d7aa52d1520650d76d014c9c646222770494d6ab63cb9825dd",
+    "gw-robotlab-exp-004/workcell/env.sh": "80c1bc77bcf460e99ca090035afa003d43238c7adcc4281844ffcafe1235f447",
+    "gw-robotlab-exp-004/workcell/dependencies.txt": "e98af247cb2d1d6694170d408dbaf437f1a1e9afd72fbe7c8f7dda707d273bc9",
+    "gw-robotlab-exp-004/preflight.py": "f0667782d7c6e249c13a3e27e7313b2bcd8f61d1dace00324f2077d31412986f",
+    "gw-robotlab-exp-001/runs/exp001-v1/manifest.json": "5828ab2866a01d30a61191bbe280b9eb453a8537e5ac2162ef1cf34e7c86f19a",
+    "gw-robotlab-exp-003/results.json": "64ca9d31443c7374e5f0413331d6624ccf6a754b0d59ccb044a038835409f2b8",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/uv.lock": "434fd4bf79eff79dcd937fb832a6bcd28a4bccba9aeb6076b8b8e1dfda0c7f8a",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/pyproject.toml": "b575f727e036206531cf72d1d68105e05c417bd853444de6adcaa958d501afce",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/scenarios.csv": "6c817fea53dc7a9942391e05f003fdbe81b774a5196dfd49734cb10b615719ee",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/rendering.py": "9a51ff07535ea06b6bb29b22efa353d7e08f1732464b6dcb8e8df30490f4d670",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/replay.py": "be6796d97a3210a4bcf4d8fbb45c6d85b174b871d48fb7a6dcc70a2c4f908e13",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/cli.py": "0bf0e521efc6234017148f62e0ffb26e2f74cca67d78641514e7c51af511fcae",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/archive.py": "94439f9f6ad671900ead10ed77576576cbf6b82a2e8a531f9455d1110c9c40f8",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/report.py": "709d358c75cd489ed26c63ab9dbb445b63fa0f8a0078a7bc7e4ad53643db1452",
+    "gw-robotlab-exp-003/PROTOCOL.md": "48d351b5afe5a5c16b5a2eb853343c761d33c71070a4847a9880c2624d02a50a",
+    "gw-robotlab-exp-003/fixtures/pins.json": "b5319c9c3ae1f32bb04713f095825d6711aa366df62c7e520fcc52f106ab9837",
+    "gw-robotlab-exp-003/pilot.py": "7d05963505b3dbd82ccbac7122920e4505ca7bded1fc31e6a32bb35185494962",
+    "gw-robotlab-exp-003/extract.py": "6795ce985a03021b59d8950052c21960a21c33522a51f9c62338c29927809fae",
+    "gw-robotlab-exp-003/pyproject.toml": "02c68ae8caa559e5805262c2e5ead3a29c2e851459832f913f7c643ee81567fc",
+    "gw-robotlab-exp-003/uv.lock": "2ed93cf3afc04c841ba9bf7ffa3bd466e3014ef7718729deb7c87b5197497cd2",
+    "gw-robotlab-exp-003/src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gw-robotlab-exp-003/src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+    "gw-robotlab-exp-003/src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+    "gw-robotlab-exp-003/src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+    "gw-robotlab-exp-003/src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+    "gw-robotlab-exp-003/src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+    "gw-robotlab-exp-003/assets/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "gw-robotlab-exp-003/configs/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+    "gw-robotlab-exp-003/fixtures/S030.npz": "e731fb39509c9dbefcb7babdbdbf8bef773305ef1b71dcb87ae5b532d6606c46",
+    "gw-robotlab-exp-003/fixtures/S071.npz": "36359f1cfd4839381d2d29598080adaf6626b103d0c1d674492ba101bffc5013",
+    "gw-robotlab-exp-003/fixtures/S072.npz": "df0ceea2b5c56a9e9c7751de6c7bcfa94c229bf64a5219fd9d757e35cdc86cab"
+  },
+  "warnings": [],
+  "verified": {
+    "S030": {
+      "offset_mm": -8.173614649,
+      "state_sha256": "4f49c2e23cc4dcc60617387d7262820c8e79a4122d3cd49f31820352932c6ab0",
+      "REPLAY": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.266,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "ac6b0ed2cd3c19c4e447aff8c5b69c5431e962963ad5039787b635360cf0a571",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.266,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "ac6b0ed2cd3c19c4e447aff8c5b69c5431e962963ad5039787b635360cf0a571",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "a2624736ef98671abb6ed11197d7f1824e722e693c83e213f94a5686ae96cd3f",
+        "trace_verified": true
+      }
+    },
+    "S071": {
+      "offset_mm": 8.144516021,
+      "state_sha256": "7e881b5e4db07ec4ba0a980b4799a18de9e65fc9b6744b577ba10800a33c8671",
+      "REPLAY": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "7782f488c9e738b006fd7ce794085e6af3bff8f8d79349c56ebd00cd32d95506",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "7782f488c9e738b006fd7ce794085e6af3bff8f8d79349c56ebd00cd32d95506",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "2c4fa98dec04beb4c292859eb520658f425a4b07caef0d654d204e7a06fe08d9",
+        "trace_verified": true
+      }
+    },
+    "S072": {
+      "offset_mm": 8.794128137,
+      "state_sha256": "27b3b8b8fdf836cc924e4f6868726b3c069b02b8ed0a710f74e60bbda8c1ef11",
+      "REPLAY": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.0745380149674385e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "65e116857a02c417d76790024521114446e754b314b2afd5543ba09e54bbb0ad",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.0745380149674385e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "65e116857a02c417d76790024521114446e754b314b2afd5543ba09e54bbb0ad",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "19d9a8ce78e6566986e7f755845e0a971f6f4c823efad347b6dc7c45ea2a48fb",
+        "trace_verified": true
+      }
+    }
+  }
+}

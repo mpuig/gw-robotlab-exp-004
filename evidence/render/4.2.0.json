@@ -1,0 +1,73 @@
+{
+  "mujoco": "4.2.0",
+  "python": "3.12.11",
+  "numpy": "2.6.0",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "backend": "cgl",
+  "api": "mujoco.rendering.classic.renderer",
+  "camera": "overview",
+  "size": [
+    640,
+    480
+  ],
+  "source_hash": "229d2e75f74bb9c51aa9d9e1e27c062a3cb7636c3b81ee6ad881400ac29ad653",
+  "cases": {
+    "S001-nominal": {
+      "poses_sha256": "442726811daf630a541127c62ca16a2beff2838590e53b5351c6bb6a3cb586b5",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    },
+    "S001-wide": {
+      "poses_sha256": "4151db8403fc368f3ff21a9da2b5814058040b860b428a5c5a4ff5c33bb32dc3",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    },
+    "S020-nominal": {
+      "poses_sha256": "219f0f178f77d08549d83f200241520d86bb357826658779bf9ed7a22e3dafdd",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    },
+    "S020-wide": {
+      "poses_sha256": "0efd9b222a7e221ed0174b64cf27129e67be64382c8e95522f711ead765172f9",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    },
+    "S042-nominal": {
+      "poses_sha256": "a27f8a7c66c7c3c11d5791ad3428b2a44bdf8be319d3411577f3e48b3f8105be",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    },
+    "S042-wide": {
+      "poses_sha256": "076fb13e72a77498776b6357526903b965c9323205bb6fa7056f4335bfc0b788",
+      "capture": {
+        "trace_equal": true,
+        "events_equal": true,
+        "result_equal": true,
+        "frames": 41
+      }
+    }
+  },
+  "GL_VENDOR": "Apple",
+  "GL_VERSION": "2.1 Metal - 91.7",
+  "GL_RENDERER": "Apple M4 Max"
+}

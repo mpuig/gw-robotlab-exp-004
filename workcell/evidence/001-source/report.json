@@ -1,0 +1,3526 @@
+{
+  "environment": {
+    "packages": {
+      "zipp": "4.1.2",
+      "websockets": "17.4",
+      "pyopengl": "4.0.0",
+      "pillow": "13.0.0",
+      "etils": "1.15.0",
+      "mujoco": "3.17.0",
+      "glfw": "2.11.1",
+      "fsspec": "2026.9.0",
+      "numpy": "2.6.0",
+      "absl-py": "2.5.1",
+      "typing_extensions": "4.16.0"
+    },
+    "native": "3.17.0",
+    "header": 3017000,
+    "python": "3.12.11",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "cpu": "Apple M4 Max",
+    "logical_cpus": 14,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "build_sha256": {
+      "libmujoco.3.17.0.dylib": "454d51fa639100018579716bd68e61285e9b53c9241b029680d82dec95bc8d53",
+      "_render.cpython-312-darwin.so": "955aa802f2636149ed521b09e0ec88fecef373da59bfb641b600388ea3eacf2c",
+      "_structs.cpython-312-darwin.so": "42ef03a6b0da6f41caed3a378056c924d3f5556f636d1f5438bb7c198d82aedd",
+      "_batch.cpython-312-darwin.so": "b645305735689c791b89d992ae8a2e2ab387d7ceed1616fb7fcb466099329c73",
+      "_callbacks.cpython-312-darwin.so": "0c7146e09d90c2e1ad283808c75071effc0d4669419d6fc39413bc7d3313f003",
+      "_enums.cpython-312-darwin.so": "e66f73e52ef7309db19320b8c59f7a1e4aca84be36f4b0236be2c2260b2504f3",
+      "_specs.cpython-312-darwin.so": "2e328e780224c795f8fc73ef9947e45d26d0bf4aaf3914f30404d2ef1a9f25e8",
+      "_constants.cpython-312-darwin.so": "0c983c022bb99c8ebf8bd43b95ad08fb5a763c1f1ad70b019af27dbc09744670",
+      "_render_filament.cpython-312-darwin.so": "60c4282b9da8fa92d26e727999c9f807df59158486885f4eb102853a6340562a",
+      "_errors.cpython-312-darwin.so": "18d3f2cfa45b9a1a3bdca58a526e16152e9ced900e235c7044fa739419a4a56f",
+      "_rollout.cpython-312-darwin.so": "5f8ccf2f4711b0901a372ca6cb35a203f8a8192e6270c3c431898d77b882d2b8",
+      "_functions.cpython-312-darwin.so": "a9f93acf8e7069f570297d7171ada194ca893770f4bbe634951de89e994e58cf",
+      "_simulate.cpython-312-darwin.so": "8e48f393c85bbcb873c42a06c757a586aacc657eaf75d9c4bf8799179b488dda",
+      "_multiarray_umath.cpython-312-darwin.so": "25b67e9868e9a960db1ec8ef8fe62ae817a63e208eb9cb0b8e1d3375c27226f4",
+      "python3.12": "7fbe9fb8729edd10efa93d5fef798d7f2d9db2ed14bb583eea8b016c455301ae"
+    }
+  },
+  "inputs": {
+    "gw-robotlab-exp-004/workcell/run.py": "3a32f034ec1497d7aa52d1520650d76d014c9c646222770494d6ab63cb9825dd",
+    "gw-robotlab-exp-004/workcell/env.sh": "80c1bc77bcf460e99ca090035afa003d43238c7adcc4281844ffcafe1235f447",
+    "gw-robotlab-exp-004/workcell/dependencies.txt": "e98af247cb2d1d6694170d408dbaf437f1a1e9afd72fbe7c8f7dda707d273bc9",
+    "gw-robotlab-exp-004/preflight.py": "f0667782d7c6e249c13a3e27e7313b2bcd8f61d1dace00324f2077d31412986f",
+    "gw-robotlab-exp-001/runs/exp001-v1/manifest.json": "5828ab2866a01d30a61191bbe280b9eb453a8537e5ac2162ef1cf34e7c86f19a",
+    "gw-robotlab-exp-003/results.json": "64ca9d31443c7374e5f0413331d6624ccf6a754b0d59ccb044a038835409f2b8",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/uv.lock": "434fd4bf79eff79dcd937fb832a6bcd28a4bccba9aeb6076b8b8e1dfda0c7f8a",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/pyproject.toml": "b575f727e036206531cf72d1d68105e05c417bd853444de6adcaa958d501afce",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/scenarios.csv": "6c817fea53dc7a9942391e05f003fdbe81b774a5196dfd49734cb10b615719ee",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/rendering.py": "9a51ff07535ea06b6bb29b22efa353d7e08f1732464b6dcb8e8df30490f4d670",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/replay.py": "be6796d97a3210a4bcf4d8fbb45c6d85b174b871d48fb7a6dcc70a2c4f908e13",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/cli.py": "0bf0e521efc6234017148f62e0ffb26e2f74cca67d78641514e7c51af511fcae",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/archive.py": "94439f9f6ad671900ead10ed77576576cbf6b82a2e8a531f9455d1110c9c40f8",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "gw-robotlab-exp-001/runs/exp001-v1/frozen/src/robot_lab/report.py": "709d358c75cd489ed26c63ab9dbb445b63fa0f8a0078a7bc7e4ad53643db1452",
+    "gw-robotlab-exp-003/PROTOCOL.md": "48d351b5afe5a5c16b5a2eb853343c761d33c71070a4847a9880c2624d02a50a",
+    "gw-robotlab-exp-003/fixtures/pins.json": "b5319c9c3ae1f32bb04713f095825d6711aa366df62c7e520fcc52f106ab9837",
+    "gw-robotlab-exp-003/pilot.py": "7d05963505b3dbd82ccbac7122920e4505ca7bded1fc31e6a32bb35185494962",
+    "gw-robotlab-exp-003/extract.py": "6795ce985a03021b59d8950052c21960a21c33522a51f9c62338c29927809fae",
+    "gw-robotlab-exp-003/pyproject.toml": "02c68ae8caa559e5805262c2e5ead3a29c2e851459832f913f7c643ee81567fc",
+    "gw-robotlab-exp-003/uv.lock": "2ed93cf3afc04c841ba9bf7ffa3bd466e3014ef7718729deb7c87b5197497cd2",
+    "gw-robotlab-exp-003/src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gw-robotlab-exp-003/src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+    "gw-robotlab-exp-003/src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+    "gw-robotlab-exp-003/src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+    "gw-robotlab-exp-003/src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+    "gw-robotlab-exp-003/src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+    "gw-robotlab-exp-003/assets/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "gw-robotlab-exp-003/configs/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+    "gw-robotlab-exp-001/runs/exp001-v1/initial/S001.npz": "8ef933e834234b12d8f027f1902a4855252f2aae2904c63d48a00a8133a70c83",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/nominal/trajectory.npz": "06b7be6103475da555ee16a6c8823280dbcf3fb56f0b2fb8d931f8e9348a827b",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/nominal/events.jsonl": "c25f64afbc0472b3eda91db4a01f60a6b0b43ff13049554eeb1407b06c6fdf51",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/nominal/result.json": "64a9335f5743b637274c43da724c910566396c9998f2ab7a41cf379d969564cd",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/wide/trajectory.npz": "3ddbcb400b42dd8710179272de422bb85201410e9042463258ac90f9730c334c",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/wide/events.jsonl": "c25f64afbc0472b3eda91db4a01f60a6b0b43ff13049554eeb1407b06c6fdf51",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S001/wide/result.json": "e622b4dfd90c5a90b3dba7ed4fb06fd4a99f6c086ee8c292c1823396b4c0d456",
+    "gw-robotlab-exp-001/runs/exp001-v1/initial/S020.npz": "db64fa175686bc59cb0d59e0fceba427bfae5abc6efcab05570b676acebaac2b",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/nominal/trajectory.npz": "d79d4f36fb5df823474f2907e36efecb1a7845df29c141d64195664d6c0fa419",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/nominal/events.jsonl": "673e715b572cd8928e086725d28b49019ada02b272369087ceca8d2533be65a3",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/nominal/result.json": "4c9cced7b1800e4d39ec46bd5444216e633dec1d27d326b7dd5f1c6919a062cb",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/wide/trajectory.npz": "50d829604fc57c34d5eb004b0a76b8c6536c1ecf6702b16e5a5da593337344fd",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/wide/events.jsonl": "5652d4c351d7b932f6e5e292134d82ea6fa8a3896be6a28fef3d42c495a91fcf",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S020/wide/result.json": "23cc03d1916b0ee8462542bf2fb13797c32c84a68a16a4915094ae92f8754020",
+    "gw-robotlab-exp-001/runs/exp001-v1/initial/S042.npz": "ad851fd7b48db641362d36418be10e64badbf244e1f53b7bc9a189946e01b4c3",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/nominal/trajectory.npz": "379ba853b744c7b8c76ef3507375bb37b806c8409a3d53f868667db5619801b3",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/nominal/events.jsonl": "25806a19c089a765be7f9ebd47d8be14a44d53769ccfa113d6a2e41606d0bc87",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/nominal/result.json": "da2ee56745fd07d85adf68f4cb488f22030f3eba7dfbcd5f2437f9c7079152d3",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/wide/trajectory.npz": "2fcd34049fd69cebe01304240a67737495376f4b3edfdc33a78e2ae7884d2194",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/wide/events.jsonl": "068df379ef1263dec50754e40a32a3be72c5d1c07eeb377cffa92dd35084c8ae",
+    "gw-robotlab-exp-001/runs/exp001-v1/episodes/S042/wide/result.json": "645137754aa7da9c636d7715a6bbcbc740d65be00295c293b02a6b0ca5ee35f5"
+  },
+  "warnings": [],
+  "model": {
+    "schema": {
+      "xml_sha256": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+      "joints": [
+        "y",
+        "x",
+        "z",
+        "left",
+        "right",
+        "free"
+      ],
+      "actuators": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bodies": [
+        "world",
+        "bin",
+        "bridge",
+        "carriage",
+        "wrist",
+        "left",
+        "right",
+        "part"
+      ],
+      "layout": {
+        "jnt_type": "3ad04e1076412f9b0fcdb08f2a28da852dbc7b2ea9b5b5d1633a2b8ce96e2081",
+        "jnt_qposadr": "cd9a54ed1f18bf97db08914e280ea7349e11ca2c4885a4d8052552ceba84208d",
+        "jnt_dofadr": "cd9a54ed1f18bf97db08914e280ea7349e11ca2c4885a4d8052552ceba84208d",
+        "actuator_trnid": "bb32ed92581b905fa87fb97c4b3c8668654f50764a39d4200553fdd7f1fa0043",
+        "actuator_trntype": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90"
+      },
+      "fields": {
+        "mjSTATE_TIME": 1,
+        "mjSTATE_QPOS": 12,
+        "mjSTATE_QVEL": 11,
+        "mjSTATE_ACT": 0,
+        "mjSTATE_HISTORY": 0,
+        "mjSTATE_WARMSTART": 11,
+        "mjSTATE_CTRL": 5,
+        "mjSTATE_QFRC_APPLIED": 11,
+        "mjSTATE_XFRC_APPLIED": 48,
+        "mjSTATE_EQ_ACTIVE": 0,
+        "mjSTATE_MOCAP_POS": 0,
+        "mjSTATE_MOCAP_QUAT": 0,
+        "mjSTATE_USERDATA": 0,
+        "mjSTATE_PLUGIN": 0
+      },
+      "mask": 16383,
+      "size": 99
+    },
+    "flags": {
+      "mjSTATE_TIME": 1,
+      "mjSTATE_QPOS": 2,
+      "mjSTATE_QVEL": 4,
+      "mjSTATE_ACT": 8,
+      "mjSTATE_HISTORY": 16,
+      "mjSTATE_WARMSTART": 32,
+      "mjSTATE_CTRL": 64,
+      "mjSTATE_QFRC_APPLIED": 128,
+      "mjSTATE_XFRC_APPLIED": 256,
+      "mjSTATE_EQ_ACTIVE": 512,
+      "mjSTATE_MOCAP_POS": 1024,
+      "mjSTATE_MOCAP_QUAT": 2048,
+      "mjSTATE_USERDATA": 4096,
+      "mjSTATE_PLUGIN": 8192
+    },
+    "precision": "float64",
+    "options": {
+      "ccd_iterations": 35,
+      "ccd_tolerance": 1e-06,
+      "cone": 1,
+      "density": 0.0,
+      "disableactuator": 0,
+      "disableflags": 0,
+      "enableflags": 0,
+      "gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "impratio": 10.0,
+      "integrator": 3,
+      "iterations": 100,
+      "jacobian": 2,
+      "ls_iterations": 50,
+      "ls_tolerance": 0.01,
+      "magnetic": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "noslip_iterations": 0,
+      "noslip_tolerance": 1e-06,
+      "o_friction": [
+        1.0,
+        1.0,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "o_margin": 0.0,
+      "o_solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ],
+      "o_solref": [
+        0.02,
+        1.0
+      ],
+      "sdf_initpoints": 40,
+      "sdf_iterations": 10,
+      "sleep_tolerance": 0.001,
+      "solver": 2,
+      "timestep": 0.002,
+      "tolerance": 1e-08,
+      "viscosity": 0.0,
+      "wind": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "integrator": "mjINT_IMPLICITFAST",
+    "solver": "mjSOL_NEWTON",
+    "cone": "mjCONE_ELLIPTIC",
+    "geoms": [
+      "table",
+      "",
+      "",
+      "floor",
+      "west",
+      "east",
+      "south",
+      "north",
+      "",
+      "",
+      "",
+      "",
+      "palm",
+      "",
+      "left",
+      "",
+      "right",
+      "block"
+    ],
+    "arrays": {
+      "jnt_type": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "jnt_qposadr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "jnt_dofadr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "jnt_axis": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "jnt_range": [
+        [
+          -0.2,
+          0.2
+        ],
+        [
+          -0.1,
+          0.06
+        ],
+        [
+          0.019,
+          0.16
+        ],
+        [
+          0.009,
+          0.03
+        ],
+        [
+          0.009,
+          0.03
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "dof_damping": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dof_armature": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actuator_trnid": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "actuator_trntype": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actuator_gainprm": [
+        [
+          6000.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          9000.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          6000.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2500.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2500.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "actuator_biasprm": [
+        [
+          0.0,
+          -6000.0,
+          -110.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9000.0,
+          -180.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -6000.0,
+          -90.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2500.0,
+          -21.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2500.0,
+          -21.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "actuator_ctrlrange": [
+        [
+          -0.1,
+          0.06
+        ],
+        [
+          -0.2,
+          0.2
+        ],
+        [
+          0.019,
+          0.16
+        ],
+        [
+          0.009,
+          0.03
+        ],
+        [
+          0.009,
+          0.03
+        ]
+      ],
+      "actuator_forcerange": [
+        [
+          -40.0,
+          40.0
+        ],
+        [
+          -60.0,
+          60.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -6.0,
+          6.0
+        ],
+        [
+          -6.0,
+          6.0
+        ]
+      ],
+      "body_mass": [
+        0.0,
+        0.20950000000000002,
+        0.45,
+        0.2,
+        0.25,
+        0.05,
+        0.05,
+        0.04
+      ],
+      "body_inertia": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0007822916666666666,
+          0.0005363418978719173,
+          0.0004285418978719173
+        ],
+        [
+          4.32e-05,
+          0.0038615999999999998,
+          0.0038615999999999998
+        ],
+        [
+          8.673333333333335e-05,
+          8.333333333333336e-05,
+          8.673333333333335e-05
+        ],
+        [
+          2.466666666666667e-05,
+          0.00016241666666666664,
+          0.00017041666666666667
+        ],
+        [
+          1.0799999999999998e-05,
+          5.666666666666667e-06,
+          5.666666666666667e-06
+        ],
+        [
+          1.0799999999999998e-05,
+          5.666666666666667e-06,
+          5.666666666666667e-06
+        ],
+        [
+          6e-06,
+          4.9199999999999995e-06,
+          4.9199999999999995e-06
+        ]
+      ],
+      "body_pos": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.004,
+          0.0,
+          0.0
+        ],
+        [
+          0.004,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.12,
+          0.015
+        ]
+      ],
+      "body_quat": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "geom_bodyid": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7
+      ],
+      "geom_type": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "geom_size": [
+        [
+          0.3,
+          0.3,
+          0.02
+        ],
+        [
+          0.014,
+          0.013,
+          0.15
+        ],
+        [
+          0.016,
+          0.24,
+          0.012
+        ],
+        [
+          0.065,
+          0.055,
+          0.0025
+        ],
+        [
+          0.0025,
+          0.055,
+          0.03
+        ],
+        [
+          0.0025,
+          0.055,
+          0.03
+        ],
+        [
+          0.06,
+          0.0025,
+          0.03
+        ],
+        [
+          0.06,
+          0.0025,
+          0.03
+        ],
+        [
+          0.16,
+          0.012,
+          0.012
+        ],
+        [
+          0.024,
+          0.028,
+          0.03
+        ],
+        [
+          0.025,
+          0.026,
+          0.025
+        ],
+        [
+          0.009,
+          0.009,
+          0.14
+        ],
+        [
+          0.043,
+          0.014,
+          0.01
+        ],
+        [
+          0.004,
+          0.01,
+          0.008
+        ],
+        [
+          0.004,
+          0.018,
+          0.018
+        ],
+        [
+          0.004,
+          0.01,
+          0.008
+        ],
+        [
+          0.004,
+          0.018,
+          0.018
+        ],
+        [
+          0.012,
+          0.015,
+          0.015
+        ]
+      ],
+      "geom_pos": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          -0.22,
+          0.0,
+          0.15
+        ],
+        [
+          -0.22,
+          0.0,
+          0.29
+        ],
+        [
+          0.0,
+          0.0,
+          0.0025
+        ],
+        [
+          -0.0625,
+          0.0,
+          0.035
+        ],
+        [
+          0.0625,
+          0.0,
+          0.035
+        ],
+        [
+          0.0,
+          -0.0525,
+          0.035
+        ],
+        [
+          0.0,
+          0.0525,
+          0.035
+        ],
+        [
+          -0.08,
+          0.0,
+          0.265
+        ],
+        [
+          -0.22,
+          0.0,
+          0.28
+        ],
+        [
+          0.0,
+          0.0,
+          0.265
+        ],
+        [
+          0.0,
+          0.0,
+          0.173
+        ],
+        [
+          0.0,
+          0.0,
+          0.041
+        ],
+        [
+          0.0,
+          0.0,
+          0.025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "geom_quat": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "geom_contype": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "geom_conaffinity": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "geom_condim": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "geom_priority": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "geom_friction": [
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          1.0,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ],
+        [
+          1.0,
+          0.003,
+          0.0001
+        ],
+        [
+          0.6,
+          0.003,
+          0.0001
+        ]
+      ],
+      "geom_margin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "geom_gap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "geom_solref": [
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ],
+        [
+          0.005,
+          1.0
+        ]
+      ],
+      "geom_solimp": [
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ],
+        [
+          0.96,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "geom_solmix": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geom_surfacevel": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "site_pos": [
+        [
+          0.0,
+          0.0,
+          0.035
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "site_size": [
+        [
+          0.06,
+          0.05,
+          0.03
+        ],
+        [
+          0.002,
+          0.005,
+          0.005
+        ]
+      ]
+    }
+  },
+  "migration": {
+    "S001": {
+      "rows": 1,
+      "max_abs_pose_component_difference": 0.0,
+      "named_sha256": "c129dec4c6f269389237bcc0075f973b22e7dd29e91f0e3439fb7f29ebc36f85",
+      "native_state_sha256": "f77b4f294e8ecb379b2419aea7dbec700414cbfd7794f4b07f197a03022ab231"
+    },
+    "S020": {
+      "rows": 1,
+      "max_abs_pose_component_difference": 0.0,
+      "named_sha256": "1cca5a67c88656cb169bd2aa983af0628c73317d67a3eaed88d539de077c552f",
+      "native_state_sha256": "45f18f27e16535f34c216ce48e1eaa55aa5fa4a4eb3bace69fca07c533e2f296"
+    },
+    "S042": {
+      "rows": 1,
+      "max_abs_pose_component_difference": 0.0,
+      "named_sha256": "9b7d5506d144d435c3e903daf1ec2633aa4cd638d64e50d5f71cab5aa967a099",
+      "native_state_sha256": "2ee400ade2e2c2db53fee02ab0b42286e0c0e9a3c03ae6aea30ab8eaf74e7d04"
+    }
+  },
+  "settlement": {
+    "S001": {
+      "offset_mm": -19.80359025,
+      "state_sha256": "f77b4f294e8ecb379b2419aea7dbec700414cbfd7794f4b07f197a03022ab231",
+      "time": 0.5000000000000003,
+      "qpos": [
+        -0.12,
+        0.0,
+        0.14,
+        0.02,
+        0.02,
+        -0.019803590292150043,
+        -0.11999999946439593,
+        0.014997391852561104,
+        1.0,
+        -2.1724737793976297e-17,
+        -5.375728316626942e-13,
+        -1.1346869214269883e-16
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.4110904690921083e-12,
+        -5.4518106825725195e-17,
+        -3.2655590649943005e-16,
+        3.3960158525346936e-15,
+        1.531045324480624e-10,
+        -1.2819353319792743e-16
+      ],
+      "warmstart": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -7.552677949006133e-10,
+        -3.523583208235545e-14,
+        -3.5410266119468127e-16,
+        2.5998069718201698e-12,
+        -3.452588817584361e-08,
+        2.6939165261082977e-13
+      ]
+    },
+    "S020": {
+      "offset_mm": -12.279851402,
+      "state_sha256": "45f18f27e16535f34c216ce48e1eaa55aa5fa4a4eb3bace69fca07c533e2f296",
+      "time": 0.5000000000000003,
+      "qpos": [
+        -0.12,
+        0.0,
+        0.14,
+        0.02,
+        0.02,
+        -0.01227985144395613,
+        -0.11999999946408153,
+        0.014997391852561102,
+        1.0,
+        -2.406922092596727e-16,
+        -4.0398480813089745e-12,
+        -4.2571190031115906e-17
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5376651973927735e-11,
+        -9.264020149452417e-16,
+        3.45004470650333e-16,
+        5.773438976406107e-14,
+        9.6581045039982e-10,
+        -1.0610929692788444e-16
+      ],
+      "warmstart": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.594319241936659e-09,
+        1.1649934587826466e-13,
+        3.4700264518233103e-15,
+        6.613025816773362e-13,
+        1.8154328723200307e-08,
+        2.2298351917821731e-13
+      ]
+    },
+    "S042": {
+      "offset_mm": -3.33330236,
+      "state_sha256": "2ee400ade2e2c2db53fee02ab0b42286e0c0e9a3c03ae6aea30ab8eaf74e7d04",
+      "time": 0.5000000000000003,
+      "qpos": [
+        -0.12,
+        0.0,
+        0.14,
+        0.02,
+        0.02,
+        -0.0033333024020923757,
+        -0.11999999946418374,
+        0.014997391852561104,
+        1.0,
+        8.126199221812837e-17,
+        -3.945862156510475e-12,
+        -1.3329483995884425e-16
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5018913045813068e-11,
+        2.9919583485324527e-16,
+        -3.2974236674610415e-16,
+        -1.8972107524884402e-14,
+        9.433410897208636e-10,
+        -3.9221759923245686e-16
+      ],
+      "warmstart": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5572204067653664e-09,
+        -1.6147563623046675e-14,
+        9.17906197096631e-16,
+        -1.3988580700874376e-12,
+        1.7732590291952185e-08,
+        8.242290481271306e-13
+      ]
+    }
+  },
+  "cases": {
+    "native-S001-nominal": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S001",
+        "controller": "nominal",
+        "offset_mm": -19.80359025,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.026814093266066347,
+          "close": 0.027145766523535727,
+          "lift": 0.02706224714290306,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0005087267780194901,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.01564099141089158,
+        "min_opening_m": 0.019993450454269306,
+        "max_penetration_m": 0.0004997212382246668
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S001"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S001"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S001"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        }
+      ],
+      "trace_sha256": "402fd7aac92c01a0f8942514ab22f72d73d0b9726be3827feb2383183bb1b922",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "232955c9a7d1e301c42fc819dc5a55a76378e3b52964b015be1b3f18275a4ecf",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "9588ce1f5d8bc884117144e0adeae90755172c43bc46fa271dead493235f221a",
+        "opening": "15d2b520300e06c04fb8adc046dc06a4fc5d1a852cfef430699dd463f8c3b7e2",
+        "block_pos": "44f70f5be9f46f5fac296f74b359988bb1ed7e5896c9367874b8d9c19fee3b1a",
+        "block_quat": "05b33bd5b4758c738a8afe2620979b836bb6190c35fb1ab8c84422ebfaa33fcf",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "d6812956343e32e19fc832361b074064ebb4cf8fddb2eaaf5c0f7044fbe10b1d"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "native-S001-wide": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S001",
+        "controller": "wide",
+        "offset_mm": -19.80359025,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.02679262265479064,
+          "close": 0.027018187843234117,
+          "lift": 0.02693657508698014,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0008139628448311786,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.01526574835369152,
+        "min_opening_m": 0.019993362997339514,
+        "max_penetration_m": 0.0004973632926790969
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S001"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S001"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S001"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        }
+      ],
+      "trace_sha256": "19d13c3314e4d5a5bcc9d07977ae51c99765446e1faedaf453fabbb98c5e9bef",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "fdf9bf8cbd2860241ab46b8893b13a97551a03331058ed73c198dc5a7254aa9b",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "24c4b2644366600564fde7be0621b20727289cf654ecf9a6d51ce9f6950952fc",
+        "opening": "dd6789e2e705c004f141efa3278f43ac9ef0159e8b9040014dfbc98bd9a87439",
+        "block_pos": "d4f683e210df669ef8cf507d88a4ddd702580ad0b32a7937858da1ef5b059005",
+        "block_quat": "e442d58cb110c772ee45c73acba09ccec668d272bc7320eaea8696f43ed838e3",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "1c2cac13d9b8cd651987fc39fdad3b370192520e7fe473c98131aee4c04af8e3"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S001-nominal": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S001",
+        "controller": "nominal",
+        "offset_mm": -19.80359025,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.026814093266066347,
+          "close": 0.027145766523535727,
+          "lift": 0.02706224714290306,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0005087267780194901,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.01564099141089158,
+        "min_opening_m": 0.019993450454269306,
+        "max_penetration_m": 0.0004997212382246668
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S001"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S001"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S001"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        }
+      ],
+      "trace_sha256": "402fd7aac92c01a0f8942514ab22f72d73d0b9726be3827feb2383183bb1b922",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "232955c9a7d1e301c42fc819dc5a55a76378e3b52964b015be1b3f18275a4ecf",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "9588ce1f5d8bc884117144e0adeae90755172c43bc46fa271dead493235f221a",
+        "opening": "15d2b520300e06c04fb8adc046dc06a4fc5d1a852cfef430699dd463f8c3b7e2",
+        "block_pos": "44f70f5be9f46f5fac296f74b359988bb1ed7e5896c9367874b8d9c19fee3b1a",
+        "block_quat": "05b33bd5b4758c738a8afe2620979b836bb6190c35fb1ab8c84422ebfaa33fcf",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "d6812956343e32e19fc832361b074064ebb4cf8fddb2eaaf5c0f7044fbe10b1d"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S001-wide": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S001",
+        "controller": "wide",
+        "offset_mm": -19.80359025,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.02679262265479064,
+          "close": 0.027018187843234117,
+          "lift": 0.02693657508698014,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0008139628448311786,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.01526574835369152,
+        "min_opening_m": 0.019993362997339514,
+        "max_penetration_m": 0.0004973632926790969
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S001"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S001"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S001"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S001"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S001"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S001"
+        }
+      ],
+      "trace_sha256": "19d13c3314e4d5a5bcc9d07977ae51c99765446e1faedaf453fabbb98c5e9bef",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "fdf9bf8cbd2860241ab46b8893b13a97551a03331058ed73c198dc5a7254aa9b",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "24c4b2644366600564fde7be0621b20727289cf654ecf9a6d51ce9f6950952fc",
+        "opening": "dd6789e2e705c004f141efa3278f43ac9ef0159e8b9040014dfbc98bd9a87439",
+        "block_pos": "d4f683e210df669ef8cf507d88a4ddd702580ad0b32a7937858da1ef5b059005",
+        "block_quat": "e442d58cb110c772ee45c73acba09ccec668d272bc7320eaea8696f43ed838e3",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "1c2cac13d9b8cd651987fc39fdad3b370192520e7fe473c98131aee4c04af8e3"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "native-S020-nominal": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S020",
+        "controller": "nominal",
+        "offset_mm": -12.279851402,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.02678731341423734,
+          "close": 0.026950936588872588,
+          "lift": 0.026915109037603985,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0005087267780194901,
+          "retract": 0.002914284384777574,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.015207895242584882,
+        "min_opening_m": 0.019992492093791083,
+        "max_penetration_m": 0.0004945316241363357
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S020"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S020"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S020"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        }
+      ],
+      "trace_sha256": "e72783f81424a0669d8c0440498e5bf104039362f552579e9a6476761d83d967",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "3d005e48491f276289ad4d5b96e01dbbfde88c3ee37a19ce4b9a46f6b84f3284",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "6af57cef401d6c66a639e41ae87fa9793750b3ed4036e50f262c24e385afc993",
+        "opening": "64c6d546b87867e83fcd70348f5dde1b126818db41bd181d27d1038055755a4e",
+        "block_pos": "b981c4d98ff02a3eb46cf042063e139028923156c498b577f9289ece3af06200",
+        "block_quat": "89d00bdadd827aa276c697cdf9376b0dd8dc781f07daa2f40cb23bf384ba6804",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "c37a53ff67e7c39c79fc848dc8952013e543ddaaaf2a5e8e43ea2704f6f2d3c0"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "native-S020-wide": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.234,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S020",
+        "controller": "wide",
+        "offset_mm": -12.279851402,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.004302004555757591,
+          "close": 0.0019455219404081962,
+          "lift": 0.004317813033952914,
+          "transfer": 0.007284559790257389,
+          "lower": 0.0028469082598783224,
+          "release": 0.001957258280681601,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.13310264529806717,
+        "min_opening_m": 0.023718498147796557,
+        "max_penetration_m": 0.0022028179507985785
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S020"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "enter",
+          "tick": 2092,
+          "time_s": 4.184,
+          "scenario": "S020"
+        },
+        {
+          "type": "exit",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S020"
+        },
+        {
+          "type": "enter",
+          "tick": 2117,
+          "time_s": 4.234,
+          "scenario": "S020"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S020"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2617,
+          "time_s": 5.234,
+          "scenario": "S020"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S020"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        }
+      ],
+      "trace_sha256": "043433408da15b2f66ff6527ff28899ce3f5c38593823faf3c10be59643d4d4d",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "3af9cc0c4842ad21df6da276776996b4b4ae7d5384893c26569278d74ed1ead2",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "2430a26ea6590596ef9f386b0ebe9044d6aefea26907d0cb344125a8d6b1625b",
+        "opening": "db08de49964711951a237d67f22adc18e182945e175f6dc14f0a5f759be59fc1",
+        "block_pos": "a142c2b522d60cb59b978af956da42b87ddf999ca41dce383e817d4b68c82f48",
+        "block_quat": "f0050a486ce24565fb33aa7e42d4723a125357942281aef59107a75ecb62a92d",
+        "inside": "0756f06b37f74e2e6116a2f50acdfbc12111ae9d01f09ffd9a13a3b339fe7d0e",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "887d2134595058c473a02c6279e7c41593623668995ef8ef64f66510240c974e",
+        "contact_count": "8ac4540fe133ca681ce6a59bfe5f5197f5639b3c4ddc8f7ff2640140f73f6b16"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S020-nominal": {
+      "result": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_timeout": false,
+        "delivery_timeout": true,
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "inside_at_deadline": false,
+        "exited_after_verification": false,
+        "scenario": "S020",
+        "controller": "nominal",
+        "offset_mm": -12.279851402,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.02678731341423734,
+          "close": 0.026950936588872588,
+          "lift": 0.026915109037603985,
+          "transfer": 0.007285601878373163,
+          "lower": 0.002914284384777574,
+          "release": 0.0005087267780194901,
+          "retract": 0.002914284384777574,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 0,
+        "lift_peak_m": 0.015207895242584882,
+        "min_opening_m": 0.019992492093791083,
+        "max_penetration_m": 0.0004945316241363357
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S020"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S020"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S020"
+        },
+        {
+          "type": "delivery_timeout",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        }
+      ],
+      "trace_sha256": "e72783f81424a0669d8c0440498e5bf104039362f552579e9a6476761d83d967",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "3d005e48491f276289ad4d5b96e01dbbfde88c3ee37a19ce4b9a46f6b84f3284",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "6af57cef401d6c66a639e41ae87fa9793750b3ed4036e50f262c24e385afc993",
+        "opening": "64c6d546b87867e83fcd70348f5dde1b126818db41bd181d27d1038055755a4e",
+        "block_pos": "b981c4d98ff02a3eb46cf042063e139028923156c498b577f9289ece3af06200",
+        "block_quat": "89d00bdadd827aa276c697cdf9376b0dd8dc781f07daa2f40cb23bf384ba6804",
+        "inside": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "e22b5011f7ad74a9f7b9f665952368fbfb5127293c8ceac4742ff2c9c8a6c33d",
+        "contact_count": "c37a53ff67e7c39c79fc848dc8952013e543ddaaaf2a5e8e43ea2704f6f2d3c0"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S020-wide": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.234,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S020",
+        "controller": "wide",
+        "offset_mm": -12.279851402,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.004302004555757591,
+          "close": 0.0019455219404081962,
+          "lift": 0.004317813033952914,
+          "transfer": 0.007284559790257389,
+          "lower": 0.0028469082598783224,
+          "release": 0.001957258280681601,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.13310264529806717,
+        "min_opening_m": 0.023718498147796557,
+        "max_penetration_m": 0.0022028179507985785
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S020"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S020"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "enter",
+          "tick": 2092,
+          "time_s": 4.184,
+          "scenario": "S020"
+        },
+        {
+          "type": "exit",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S020"
+        },
+        {
+          "type": "enter",
+          "tick": 2117,
+          "time_s": 4.234,
+          "scenario": "S020"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S020"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S020"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2617,
+          "time_s": 5.234,
+          "scenario": "S020"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S020"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S020"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S020"
+        }
+      ],
+      "trace_sha256": "043433408da15b2f66ff6527ff28899ce3f5c38593823faf3c10be59643d4d4d",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "3af9cc0c4842ad21df6da276776996b4b4ae7d5384893c26569278d74ed1ead2",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "2430a26ea6590596ef9f386b0ebe9044d6aefea26907d0cb344125a8d6b1625b",
+        "opening": "db08de49964711951a237d67f22adc18e182945e175f6dc14f0a5f759be59fc1",
+        "block_pos": "a142c2b522d60cb59b978af956da42b87ddf999ca41dce383e817d4b68c82f48",
+        "block_quat": "f0050a486ce24565fb33aa7e42d4723a125357942281aef59107a75ecb62a92d",
+        "inside": "0756f06b37f74e2e6116a2f50acdfbc12111ae9d01f09ffd9a13a3b339fe7d0e",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "887d2134595058c473a02c6279e7c41593623668995ef8ef64f66510240c974e",
+        "contact_count": "8ac4540fe133ca681ce6a59bfe5f5197f5639b3c4ddc8f7ff2640140f73f6b16"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "native-S042-nominal": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S042",
+        "controller": "nominal",
+        "offset_mm": -3.33330236,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.004302004555757591,
+          "close": 0.0019662323064617883,
+          "lift": 0.004317813033976672,
+          "transfer": 0.00728455979017501,
+          "lower": 0.0028469082598783363,
+          "release": 0.001957258280681608,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.13311949201535497,
+        "min_opening_m": 0.02391449355168674,
+        "max_penetration_m": 0.0008017325942748009
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S042"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S042"
+        },
+        {
+          "type": "exit",
+          "tick": 2121,
+          "time_s": 4.242,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2132,
+          "time_s": 4.264,
+          "scenario": "S042"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S042"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2632,
+          "time_s": 5.264,
+          "scenario": "S042"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S042"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S042"
+        }
+      ],
+      "trace_sha256": "61b61a78f406ae5b7c5a098da75c1a9771689f4081f3635d51ccedfbda6df5e2",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "690baf1b9a1ff5fff1bdcd35f1728f37239cddc979b9c97960cd35875495e1ad",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "5b70731ce97ccf06d5b649be211905f9aac3074072919e4a2e34b5ec6790f7b2",
+        "opening": "fff8eceaa9e3ab7fe1ddd4dc81d20f88e4743fb7624d488ccc917db7b9c757f7",
+        "block_pos": "101576bfcc29c4569662779a27255eb9cdcc7b3a71c82c9dfe20cee06aee387c",
+        "block_quat": "193156565edc1b2f62c4a2ad15cfcc10f9036ebd7d2f0b0576bea5bc639d3c04",
+        "inside": "7c097333b898302806e4d5936e4955114379536335822bb693f8c5c2bfafa88b",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "eaae2cc459c902ea9fe8d6a6f7cd9f032a22cd9724a32881bed0ca1f4088a57a",
+        "contact_count": "850b8f1e74b3b86bd01cb946e312778df2896c918d2fcbbb21845daf5950bdf9"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "native-S042-wide": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.234,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S042",
+        "controller": "wide",
+        "offset_mm": -3.33330236,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.004302004555757591,
+          "close": 0.0019337229060832142,
+          "lift": 0.004317813034010409,
+          "transfer": 0.007284559790072354,
+          "lower": 0.0028469082598783224,
+          "release": 0.001957258280681594,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.1331406168540154,
+        "min_opening_m": 0.023807200435211562,
+        "max_penetration_m": 0.002170985914827035
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S042"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2092,
+          "time_s": 4.184,
+          "scenario": "S042"
+        },
+        {
+          "type": "exit",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2117,
+          "time_s": 4.234,
+          "scenario": "S042"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S042"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2617,
+          "time_s": 5.234,
+          "scenario": "S042"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S042"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S042"
+        }
+      ],
+      "trace_sha256": "585f3fb786f93b7eccf3fa8c2c100aedf338bdd4776481ac9b7bb24f06a3e767",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "cdaecaeb8515ca83002b2dbe923c077b00063bbab05507d3ac90d130e3df9b3b",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "aed7d81440afcdd742cc2056647f5d1de67abce4313e93cf760bb32df4f96f46",
+        "opening": "0f265e7f2366666d05ad6b61813d9c27c93aa26c1f757dcc68ed402494824da7",
+        "block_pos": "8fe3c8227bc05fe26adecda7387cdfb1db23abc0287b33706bda499104c8c05b",
+        "block_quat": "6d2d6e0eabb16309d78add5098937364e979f3592735034e020c686c2ea84272",
+        "inside": "0756f06b37f74e2e6116a2f50acdfbc12111ae9d01f09ffd9a13a3b339fe7d0e",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "97062df50d415c81fe803a4d3d296cf7fe560a70aeb2436c7c3fc3b1421b0c69",
+        "contact_count": "569a2dba3579c1e2073850d03ec1c02c88d00f3c7a47b6afccc8f7039b61dc94"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S042-nominal": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S042",
+        "controller": "nominal",
+        "offset_mm": -3.33330236,
+        "parameters": {
+          "opening_mm": 40.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.0,
+          "descend": 0.004302004555757591,
+          "close": 0.0019662323064617883,
+          "lift": 0.004317813033976672,
+          "transfer": 0.00728455979017501,
+          "lower": 0.0028469082598783363,
+          "release": 0.001957258280681608,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.13311949201535497,
+        "min_opening_m": 0.02391449355168674,
+        "max_penetration_m": 0.0008017325942748009
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S042"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S042"
+        },
+        {
+          "type": "exit",
+          "tick": 2121,
+          "time_s": 4.242,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2132,
+          "time_s": 4.264,
+          "scenario": "S042"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S042"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2632,
+          "time_s": 5.264,
+          "scenario": "S042"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S042"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S042"
+        }
+      ],
+      "trace_sha256": "61b61a78f406ae5b7c5a098da75c1a9771689f4081f3635d51ccedfbda6df5e2",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "690baf1b9a1ff5fff1bdcd35f1728f37239cddc979b9c97960cd35875495e1ad",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "tcp": "5b70731ce97ccf06d5b649be211905f9aac3074072919e4a2e34b5ec6790f7b2",
+        "opening": "fff8eceaa9e3ab7fe1ddd4dc81d20f88e4743fb7624d488ccc917db7b9c757f7",
+        "block_pos": "101576bfcc29c4569662779a27255eb9cdcc7b3a71c82c9dfe20cee06aee387c",
+        "block_quat": "193156565edc1b2f62c4a2ad15cfcc10f9036ebd7d2f0b0576bea5bc639d3c04",
+        "inside": "7c097333b898302806e4d5936e4955114379536335822bb693f8c5c2bfafa88b",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "eaae2cc459c902ea9fe8d6a6f7cd9f032a22cd9724a32881bed0ca1f4088a57a",
+        "contact_count": "850b8f1e74b3b86bd01cb946e312778df2896c918d2fcbbb21845daf5950bdf9"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    },
+    "common-S042-wide": {
+      "result": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_timeout": false,
+        "delivery_timeout": false,
+        "motion_s": 6.118,
+        "delivery_s": 5.234,
+        "inside_at_deadline": true,
+        "exited_after_verification": false,
+        "scenario": "S042",
+        "controller": "wide",
+        "offset_mm": -3.33330236,
+        "parameters": {
+          "opening_mm": 52.0
+        },
+        "valid": true,
+        "max_tracking_m": {
+          "prepare": 0.00030523606681169546,
+          "descend": 0.004302004555757591,
+          "close": 0.0019337229060832142,
+          "lift": 0.004317813034010409,
+          "transfer": 0.007284559790072354,
+          "lower": 0.0028469082598783224,
+          "release": 0.001957258280681594,
+          "retract": 0.002914284384777588,
+          "return": 0.007285601878373163,
+          "hold": 0.0003633545368003227
+        },
+        "bilateral_lift_ticks": 400,
+        "lift_peak_m": 0.1331406168540154,
+        "min_opening_m": 0.023807200435211562,
+        "max_penetration_m": 0.002170985914827035
+      },
+      "events": [
+        {
+          "type": "prepare",
+          "tick": 0,
+          "time_s": 0.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "descend",
+          "tick": 200,
+          "time_s": 0.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "close",
+          "tick": 600,
+          "time_s": 1.2,
+          "scenario": "S042"
+        },
+        {
+          "type": "lift",
+          "tick": 800,
+          "time_s": 1.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "transfer",
+          "tick": 1200,
+          "time_s": 2.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "lower",
+          "tick": 1800,
+          "time_s": 3.6,
+          "scenario": "S042"
+        },
+        {
+          "type": "release",
+          "tick": 2000,
+          "time_s": 4.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2092,
+          "time_s": 4.184,
+          "scenario": "S042"
+        },
+        {
+          "type": "exit",
+          "tick": 2107,
+          "time_s": 4.214,
+          "scenario": "S042"
+        },
+        {
+          "type": "enter",
+          "tick": 2117,
+          "time_s": 4.234,
+          "scenario": "S042"
+        },
+        {
+          "type": "retract",
+          "tick": 2200,
+          "time_s": 4.4,
+          "scenario": "S042"
+        },
+        {
+          "type": "return",
+          "tick": 2400,
+          "time_s": 4.8,
+          "scenario": "S042"
+        },
+        {
+          "type": "verified_delivery",
+          "tick": 2617,
+          "time_s": 5.234,
+          "scenario": "S042"
+        },
+        {
+          "type": "hold",
+          "tick": 3000,
+          "time_s": 6.0,
+          "scenario": "S042"
+        },
+        {
+          "type": "motion_completed",
+          "tick": 3059,
+          "time_s": 6.118,
+          "scenario": "S042"
+        },
+        {
+          "type": "end",
+          "tick": 4000,
+          "time_s": 8.0,
+          "scenario": "S042"
+        }
+      ],
+      "trace_sha256": "585f3fb786f93b7eccf3fa8c2c100aedf338bdd4776481ac9b7bb24f06a3e767",
+      "array_sha256": {
+        "ticks": "97d30c91e0279a3904fcbb0620f9ce48593aa437900f4df56a11087b1eb61f53",
+        "states": "cdaecaeb8515ca83002b2dbe923c077b00063bbab05507d3ac90d130e3df9b3b",
+        "action_ticks": "00ce080d5dabe14dd79c01a7e41ab8e95d0469ffee91d08bc3001b71d917942e",
+        "actions": "9fb260d16b1b7581feaae4b00f8446479711bc362020bfb045cbfe9f765f70c1",
+        "tcp": "aed7d81440afcdd742cc2056647f5d1de67abce4313e93cf760bb32df4f96f46",
+        "opening": "0f265e7f2366666d05ad6b61813d9c27c93aa26c1f757dcc68ed402494824da7",
+        "block_pos": "8fe3c8227bc05fe26adecda7387cdfb1db23abc0287b33706bda499104c8c05b",
+        "block_quat": "6d2d6e0eabb16309d78add5098937364e979f3592735034e020c686c2ea84272",
+        "inside": "0756f06b37f74e2e6116a2f50acdfbc12111ae9d01f09ffd9a13a3b339fe7d0e",
+        "phase": "36cd47af7bc730d6ba2e16a75cbcdc1e6ce8dae577941ff3bdb4bfd94196f293",
+        "bilateral": "97062df50d415c81fe803a4d3d296cf7fe560a70aeb2436c7c3fc3b1421b0c69",
+        "contact_count": "569a2dba3579c1e2073850d03ec1c02c88d00f3c7a47b6afccc8f7039b61dc94"
+      },
+      "start_s": 0.5000000000000003,
+      "end_s": 8.499999999999508,
+      "max_elapsed_error_s": 6.590283874174929e-13
+    }
+  }
+}
